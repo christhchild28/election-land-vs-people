@@ -31,7 +31,7 @@ h1{margin:4px 0}#dek{font-size:14px;line-height:1.35}.tag{font-size:12px;padding
 #full:empty{display:none}#full h3{font:700 18px/1.25 Georgia,serif;margin:14px 0 4px}table.full{width:100%;border-collapse:collapse;font-size:13px}
 table.full th,table.full td{padding:5px 3px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}table.full th:first-child,table.full td:first-child{text-align:left;white-space:normal}
 #sub{margin:4px 0 10px;font-size:clamp(16px,4.4vw,19px);line-height:1.4}
-</style></head><body><main>
+.tc{display:block;margin:14px 0 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fcfbf8;color:#17181c;text-decoration:none}.tc img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;background:#fcfbf8}.tc span{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 14px;font-weight:600;font-size:15px;border-top:1px solid #e6e3da;min-height:44px}.tc span:after{content:"→";font-weight:400}.tc:focus-visible{outline:2px solid currentColor;outline-offset:2px}</style></head><body><main>
 <div id="langs" role="group"></div>
 <h1 id="h"></h1><p id="sub"></p><div class="row" id="views" role="group"></div>
 <section id="nat"></section><p id="dek"></p><div class="row" id="geos" role="group"></div>
@@ -43,7 +43,7 @@ table.full th,table.full td{padding:5px 3px;border-bottom:1px solid var(--line);
 <div class="row" id="lvls" role="group"></div>
 <div class="row"><label for="prsel" id="prl"></label><select id="prsel"></select></div><div id="card" aria-live="polite"></div><div id="full"></div>
 <details id="how"><summary id="howt"></summary><div id="howb"></div></details>
-<p class="mut"><a id="towns" style="color:inherit;display:inline-block;padding:8px 0" href="towns/"></a></p>
+<a id="towns" class="tc" href="towns/"><img src="img/towns-map.jpg" width=1200 height=904 alt="" loading="lazy"><span id="townst"></span></a>
 <details><summary id="tt"></summary><div id="tbl"></div></details>
 <p class="mut" id="notes"></p>
 </main><script>
@@ -217,7 +217,7 @@ function render(){document.documentElement.lang=lang;document.title=t('title');
  map();card();full();
  $('rkey').textContent=geo==='seats'?t('region_key')+': '+Object.entries(CODE).sort((a,b)=>a[1].localeCompare(b[1])).map(([r,c])=>c+' '+r.replace('Ciudad Autónoma de ','')).join(' · '):'';
  const P=x=>new Intl.NumberFormat(lang,{style:'percent'}).format(x),K={total:num(350,0),n:num(52,0),two:num(2,0),three:num(3,0),one:num(1,0),rest:num(248,0),thr:P(.03)};
- $('towns').textContent=t('m_link');$('howt').textContent=t('how_title');$('howb').innerHTML=['how_size','how_min','how_dhondt','how_small'].map(k=>`<p>${t(k,K)}</p>`).join('')}
+ $('townst').textContent=t('m_link');$('towns').title=t('m_link');$('howt').textContent=t('how_title');$('howb').innerHTML=['how_size','how_min','how_dhondt','how_small'].map(k=>`<p>${t(k,K)}</p>`).join('')}
 document.addEventListener('click',e=>{if(e.target.closest('[data-all]')){allLists=!allLists;return full()}const b=e.target.closest('[data-l],[data-v],[data-f],[data-g],[data-o],[data-r],[data-lv],[data-reg],g.p');if(!b)return;const d=b.dataset;
  if(d.lv){lv=d.lv;if(lv==='reg')selR=D.find(x=>x.id===sel)?.region||null;return render()}
  if(d.reg){lv='reg';selR=d.reg;sel=D.find(x=>x.region===selR).id;return render()}
