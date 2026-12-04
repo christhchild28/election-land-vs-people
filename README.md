@@ -11,6 +11,7 @@ Interactive election cartograms. Each page opens on a country's real map; tap a 
 | [`bulgaria/`](bulgaria/) | April 2026 parliamentary | ~100,000 registered voters | 28 provinces + abroad |
 | [`new-zealand/`](new-zealand/) | 2026 general (preliminary, official 27 Nov) | population | 64 general + 7 Māori electorates ([`maori/`](new-zealand/maori/)) |
 | [`trinidad-tobago/`](trinidad-tobago/) | 2025 general | population | 41 constituencies |
+| [`spain/what-if/`](spain/what-if/) | 2026 general (provisional) | map of regions, 30 voter groups | 19 regions |
 
 Each page is a single standalone HTML file (D3 7.9.0 from cdnjs, Google Fonts). No build step is needed to host them.
 
@@ -38,6 +39,10 @@ Full source notes are in each page's footnote. Summary:
 
 **Trinidad and Tobago**
 - Constituency results for 2025. Swing is missing for Tobago constituencies.
+
+**Spain: what if only … had voted?** (`spain/what-if/`)
+- Group estimates come from CIS microdata (study 3584 for 2026, study 3411 for 2023), scaled so each region matches its actual provisional or final result. The scaling assumes the survey's error was the same in every group. Estimates, not official results; groups with fewer than 100 interviews in a region are flagged and under 30 are not shown.
+- Provisional count; overseas votes (counted from 4 December) are not included. The 2026 inputs need rerunning when the official count is published.
 
 ## Repository layout
 
