@@ -34,7 +34,7 @@ h=float(os.environ.get('LENS_GRID',cfg.lens['grid']))*F; NX=int((X1-X0)/h); NY=i
 gx=X0+(np.arange(NX)+.5)*hx; gy=Y0+(np.arange(NY)+.5)*hy; GX,GY=np.meshgrid(gx,gy)
 meanD=nhex.sum()/allarea.sum()
 G=np.ones((NY,NX)); LAB=-np.ones((NY,NX),int)   # LAB = county index per grid cell (-1 = none)
-for i,L in enumerate(polys):
+for i,L in sorted(enumerate(polys),key=lambda q:-allarea[q[0]]):   # largest first, so an enclave (a city inside its region) is not painted over
     for p in L:
         m=shapely.contains_xy(p,GX.ravel(),GY.ravel()).reshape(NY,NX)
         G[m]=(nhex[i]/allarea[i])/meanD; LAB[m]=i

@@ -51,6 +51,7 @@ if _parties and _ch:
     from shapely.ops import transform
     _vr = {r['electorate']: r for r in _csv.DictReader(open(cfg.inp(_ch['votes']), encoding='utf-8'))}
     _PK = [('National', 'National', 'National'), ('Labour', 'Labour', 'Labour'), ('Greens', 'Greens', 'Greens'), ('ACT', 'ACT', 'ACT'), ('NZ First', 'NZ First', 'NZ First'), ('Te P\u0101ti M\u0101ori', 'Te P\u0101ti M\u0101ori', 'TPM')]
+    _PK = [tuple(x) for x in _ch['pickers']] if _ch.get('pickers') else _PK
     _pn = [q['name'] for q in _parties]
     meta['pickers'] = [dict(k=k, s=sh, pi=(_pn.index(nm) if nm in _pn else None)) for k, nm, sh in _PK]
     meta['votes'] = {n: dict(tv=int(_vr[n]['party_votes']), p={k: int(_vr[n][k]) for k, _, _ in _PK}) for n in names}
