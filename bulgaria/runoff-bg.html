@@ -234,18 +234,18 @@ td.m { font-family: var(--f-mono); }
 .layernav a[aria-current="page"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 </style>
 
-<div class="wrap">
+<style>.pgnav{display:flex;justify-content:space-between;align-items:center;gap:12px}.pgnav .lang{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;font:500 14px var(--f-body);color:var(--ink);text-underline-offset:3px}</style><div class="wrap">
   <header>
-    <nav class="pgnav"><a class="back" href="../">&larr; Всички избори</a></nav>
+    <nav class="pgnav"><a class="back" href="../">&larr; Всички избори</a><a class="lang" href="runoff.html" lang="en" hreflang="en">English</a></nav>
         <div id="intro-host" hidden></div>
     <p class="kicker" id="mapstart">България · президентски балотаж · 1 ноември 2026</p>
     <h1>България: територия и избиратели</h1>
     <p class="dek" id="dek"></p>
-    <div class="layernav" id="layernav" role="group" aria-label="Electorate layer"></div>
+    <div class="layernav" id="layernav" role="group" aria-label="Избор"></div>
   </header>
 
   <div class="controls">
-    <div class="seg" role="group" aria-label="Map view">
+    <div class="seg" role="group" aria-label="Изглед на картата">
       <button type="button" data-m="land" aria-pressed="true">Територия</button>
       <button type="button" data-m="lens" aria-pressed="false" id="bLens" disabled>Леща</button>
       <button type="button" data-m="pop" aria-pressed="false">Избиратели</button>
@@ -258,18 +258,18 @@ td.m { font-family: var(--f-mono); }
 
   <div class="grid">
     <div class="mapwrap" id="mapwrap">
-      <svg class="map" id="map" role="img" aria-label="Bulgaria district map of the 2026 presidential runoff result. Choose People to redraw each district in proportion to its registered voters. A table of all districts follows."></svg>
+      <svg class="map" id="map" role="img" aria-label="Карта на районите в България. „Избиратели“ преоразмерява всеки район по избиратели. Следва таблица на всички райони."></svg>
       
       <!-- NOTE: dormant lens control. The Magnify / Whole map toggle is permanently hidden (lensctl.hidden is forced true in uiMode).
            It is kept in the DOM because applySize() reads #lsize [aria-pressed=true] to pick the lens mode; Whole map (data-s=2) is
            pressed by default, so the Cartogram view is always the full warp. To bring Magnify back, show this block again. -->
       <div class="lensctl" id="lensctl" hidden>
-        <div class="seg sm" role="group" aria-label="Lens mode" id="lsize"><button type="button" data-s="1" aria-pressed="false">Magnify</button><button type="button" data-s="2" aria-pressed="true">Whole map</button></div>
+        <div class="seg sm" role="group" aria-label="Режим на лещата" id="lsize"><button type="button" data-s="1" aria-pressed="false">Magnify</button><button type="button" data-s="2" aria-pressed="true">Whole map</button></div>
       </div>
     </div>
 
     <aside class="side">
-      <aside class="sheet" id="card" aria-live="polite" aria-label="District details"></aside>
+      <aside class="sheet" id="card" aria-live="polite" aria-label="Данни за района"></aside>
       
       <div class="chips" id="chips"></div>
       <h2>Кой какво спечели</h2>
@@ -307,11 +307,11 @@ var el=document.getElementById("th");function draw(){var o=calc(+el.value);docum
   <div class="foot">
     <p id="method"></p>
     
-    <p class="byline">By Christian Theodore &middot; Media Intelligence Architect, Fovea</p>
+    <p class="byline">Кристиан Теодор &middot; Media Intelligence Architect, Fovea</p>
   </div>
 </div>
 
-<template id="intro-tpl"><style>:host{display:block;font:400 16px/1.55 var(--f-body);color:var(--ink)}h1{font:800 clamp(28px,7vw,42px)/1.05 var(--f-body);letter-spacing:-.02em;margin:0 0 10px}h2{font:800 22px/1.2 var(--f-body);margin:26px 0 8px}p{max-width:64ch;color:var(--ink-2)}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0}.stat{border:1px solid var(--hair);border-radius:12px;padding:12px 10px;background:var(--raised)}.stat b{display:block;font:800 clamp(24px,7vw,40px)/1 var(--f-body)}.stat span{display:block;font:500 12px/1.3 var(--f-mono);color:var(--ink-3);margin-top:6px}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:7px 4px;border-bottom:1px solid var(--hair)}th:first-child,td:first-child{text-align:left}td i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px}a{color:var(--ink);display:inline-flex;align-items:center;min-height:44px}.by,.note{font-size:13px;color:var(--ink-3)}</style><h1>България избира президент</h1><p>Илияна Йотова спечели балотажа на 1 ноември. Андрей Гюров взе южната и централната част на София, Кърджали и вота в чужбина.</p><p class="by">Кристиан Теодор · Media Intelligence Architect, Fovea</p><a href="#map" id="skip">Към картата ↓</a><div class="stats"><div class="stat"><b>57.6%</b><span>Йотова</span></div><div class="stat"><b>39.5%</b><span>Гюров</span></div><div class="stat"><b>28.7%</b><span>избирателна активност</span></div></div><table><tr><th>Кандидатска двойка</th><th>Гласове</th><th>%</th></tr><tr><td><i style="background:var(--p0)"></i>Йотова / Вълчев</td><td>1,093,852</td><td>57.6</td></tr><tr><td><i style="background:var(--p1)"></i>Гюров / Кандев</td><td>750,251</td><td>39.5</td></tr><tr><td><i style="background:var(--ink-3)"></i>Не подкрепям никого</td><td>56,080</td><td>3.0</td></tr></table><h2>Защо е важно</h2><p>Йотова, вицепрезидент при Радев, стана президент през януари 2026 г. след оставката му. Подкрепи я Прогресивна България на премиера Радев. Гюров беше подкрепен от Продължаваме промяната и Демократична България. ГЕРБ и ДПС нямаха кандидат.</p><p>Постът е предимно представителен, но дава право на вето, което парламентът може да преодолее, и на назначаване на служебен премиер.</p><p class="note">Данни: Централна избирателна комисия. Контекст: <a href="https://www.osw.waw.pl/en/publikacje/analyses/2026-11-02/bulgarias-presidential-election-ruling-camp-consolidates-power">OSW, 2 Nov 2026</a></p></template>
+<template id="intro-tpl"><style>:host{display:block;font:400 16px/1.55 var(--f-body);color:var(--ink)}h1{font:800 clamp(28px,7vw,42px)/1.05 var(--f-body);letter-spacing:-.02em;margin:0 0 10px}h2{font:800 22px/1.2 var(--f-body);margin:26px 0 8px}p{max-width:64ch;color:var(--ink-2)}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0}.stat{border:1px solid var(--hair);border-radius:12px;padding:12px 10px;background:var(--raised)}.stat b{display:block;font:800 clamp(24px,7vw,40px)/1 var(--f-body)}.stat span{display:block;font:500 12px/1.3 var(--f-mono);color:var(--ink-3);margin-top:6px}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:7px 4px;border-bottom:1px solid var(--hair)}th:first-child,td:first-child{text-align:left}td i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px}a{color:var(--ink);display:inline-flex;align-items:center;min-height:44px}.by,.note{font-size:13px;color:var(--ink-3)}</style><h1>България избира президент</h1><p>Илияна Йотова спечели балотажа на 1 ноември. Андрей Гюров взе южната и централната част на София, Кърджали и вота в чужбина.</p><p class="by">Кристиан Теодор · Media Intelligence Architect, Fovea</p><a href="#map" id="skip">Към картата ↓</a><div class="stats"><div class="stat"><b>57.6%</b><span>Йотова</span></div><div class="stat"><b>39.5%</b><span>Гюров</span></div><div class="stat"><b>28.7%</b><span>избирателна активност</span></div></div><table><tr><th>Кандидатска двойка</th><th>Гласове</th><th>%</th></tr><tr><td><i style="background:var(--p0)"></i>Йотова / Вълчев</td><td>1,093,852</td><td>57.6</td></tr><tr><td><i style="background:var(--p1)"></i>Гюров / Кандев</td><td>750,251</td><td>39.5</td></tr><tr><td><i style="background:var(--ink-3)"></i>Не подкрепям никого</td><td>56,080</td><td>3.0</td></tr></table><h2>Защо е важно</h2><p>Йотова, вицепрезидент при Радев, стана президент през януари 2026 г. след оставката му. Подкрепи я Прогресивна България на премиера Радев. Гюров беше подкрепен от Продължаваме промяната и Демократична България. ГЕРБ и ДПС нямаха кандидат.</p><p>Постът е предимно представителен, но дава право на вето, което парламентът може да преодолее, и на назначаване на служебен премиер.</p><p class="note">Данни: Централна избирателна комисия. Контекст: <a href="https://www.osw.waw.pl/en/publikacje/analyses/2026-11-02/bulgarias-presidential-election-ruling-camp-consolidates-power">OSW, 2.11.2026</a></p></template>
 <script>
 (function () {
   var LIVE = false;   // true: card follows the pointer over the map (no lens dragging any more); false: card changes only on tap (desktop: hover previews)
@@ -718,7 +718,7 @@ var el=document.getElementById("th");function draw(){var o=calc(+el.value);docum
   function chipsHTML(cur) {   // Land view, 2+ districts open: one chip per district + a combined summary and Revert all
     if (view !== 'land' || SL.length < 2) return '';
     var L = 0, P = 0; SL.forEach(function (i) { L += C[i].landS; P += C[i].popS; });
-    return '<div class="sc-wrap"><div class="sc-row" role="group" aria-label="Open districts">' + SL.map(function (i) {
+    return '<div class="sc-wrap"><div class="sc-row" role="group" aria-label="Отворени райони">' + SL.map(function (i) {
       var c = C[i], on = i === cur;
       return '<button type="button" class="sc' + (on ? ' on' : '') + '" data-i="' + i + '" aria-pressed="' + on + '"><i style="background:' + css(pcol(c)) + '"></i>' + esc(c.name) + '</button>';
     }).join('') + '</div><div class="sc-sum"><span>' + SL.length + ' района имат <b>' + pct1(L) + '</b> от територията и <b>' + pct1(P) + '</b> от избирателите</span><button type="button" class="sc-rv">Върни всички</button></div></div>';
@@ -729,7 +729,7 @@ var el=document.getElementById("th");function draw(){var o=calc(+el.value);docum
       '<div class="pn-hd"><div style="min-width:0"><span class="pn-n">' + esc(c.name) + '</span><span class="pn-c">' + esc(META.kindLabel) + ' · ' + fmt(c.pop) + ' избиратели</span></div>' +
       '<div class="pn-r"><span class="pn-p" style="background:' + col + ';color:' + (dk ? '#fff' : '#0b0b0b') + '">' + esc(lead) + '</span>' +
       '<button type="button" class="pn-b pn-tgl" aria-expanded="' + full + '">' + (full ? 'По-малко' : 'Още') + '</button>' +
-      '<button type="button" class="pn-b pn-x" aria-label="Close">✕</button></div></div>' +
+      '<button type="button" class="pn-b pn-x" aria-label="Затвори">✕</button></div></div>' +
       '<div class="pn-key">' + barRow('Земя', c.landS, mx, 'var(--ink-3)') + barRow('Вот', c.popS, mx, col) + '<div class="pn-rel"><b>' + fx(c).replace(' ', '</b> ') + ' по избиратели</div></div>' +
       '<div class="pn-more"><div class="pn-st"><span>Победител <b>' + esc(cand ? cand + ' (' + P.name + ')' : P.name) + '</b></span><span>Преднина <b>' + fmt(c.mv) + ' гласа</b></span><span>Избиратели <b>' + fmt(c.pop) + '</b></span><span>Шестоъгълници <b>' + c.n + '</b></span><span>Територия <b>' + pct1(c.landS) + '</b></span><span>Избиратели <b>' + pct1(c.popS) + '</b></span></div></div>';
   }
@@ -827,7 +827,7 @@ var el=document.getElementById("th");function draw(){var o=calc(+el.value);docum
     recolor();
   }
   if (PR) { document.getElementById('mWin').addEventListener('click', function () { track('color', 'winner'); setMode(0); }); document.getElementById('mSw').addEventListener('click', function () { track('color', 'swing'); setMode(1); }); document.getElementById('swcap').textContent = SWCAP; }
-  (function(){document.getElementById("layernav").innerHTML=[["bg.html", "Парламент, април", false], ["runoff-bg.html", "Президентски балотаж", true], ["runoff.html", "English", false]].map(function(a){return '<a href="'+a[0]+'"'+(a[2]?' aria-current="page"':"")+'>'+a[1]+"</a>"}).join("")})();
+  (function(){document.getElementById("layernav").innerHTML=[["bg.html?map", "Парламент, април", false], ["runoff-bg.html?map", "Президентски балотаж", true]].map(function(a){return '<a href="'+a[0]+'"'+(a[2]?' aria-current="page"':"")+'>'+a[1]+"</a>"}).join("")})();
   /* ---------- charts: density vs the vote, and who grows or shrinks ---------- */
   (function () {
     var V = META.votes, KM = META.km2, PK = META.pickers || [];
@@ -884,8 +884,8 @@ var el=document.getElementById("th");function draw(){var o=calc(+el.value);docum
       var line = fit ? '<line class="fit" x1="' + sx(xd[0] + .04) + '" y1="' + sy(fit.a + fit.b * (xd[0] + .04)) + '" x2="' + sx(xd[1] - .04) + '" y2="' + sy(fit.a + fit.b * (xd[1] - .04)) + '"/>' : '';
       var note = small ? '' : (Math.abs(fit.r) < .2 ? 'Гъстотата казва малко за подкрепата за ' + esc(sel) : 'По-гъстите райони дават на <b>' + esc(sel) + '</b> ' + (fit.r > 0 ? 'повече' : 'по-малко') + ' гласове') + ' (<b>r = ' + (fit.r < 0 ? '−' : '') + Math.abs(fit.r).toFixed(2) + '</b>, претеглено по гласове; линията е трендът). Сравняват се райони, не отделни избиратели.';
       el.innerHTML = '<h3>Гъстота и вот</h3><p class="cs">Всяка точка е район в цвета на победителя. Изберете какво да е по вертикалата.</p>' +
-        '<div class="scp" role="group" aria-label="Party on the vertical axis">' + PK.map(function (p) { return '<button type="button" data-p="' + esc(p.k) + '" aria-pressed="' + (p.k === sel) + '"><i class="dot" style="background:' + pkCol(p) + '"></i>' + esc(p.s) + '</button>'; }).join('') + '</div>' +
-        '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Scatter of people per square kilometre against ' + esc(sel) + ' share of the vote, by district">' + g + line + dots + '<g id="scLb"></g>' + hits +
+        '<div class="scp" role="group" aria-label="Партия по вертикалата">' + PK.map(function (p) { return '<button type="button" data-p="' + esc(p.k) + '" aria-pressed="' + (p.k === sel) + '"><i class="dot" style="background:' + pkCol(p) + '"></i>' + esc(p.s) + '</button>'; }).join('') + '</div>' +
+        '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Избиратели на km² спрямо дела на ' + esc(sel) + ', по райони">' + g + line + dots + '<g id="scLb"></g>' + hits +
         '<text class="ax" x="' + (Lm + W - Rm) / 2 + '" y="' + (H - 5) + '" text-anchor="middle">Избиратели на km² · лог. скала</text><text class="ax" transform="translate(9 ' + (Tm + H - Bm) / 2 + ') rotate(-90)" text-anchor="middle">' + esc(sel) + ' % от вота</text></svg>' +
         '<p class="nt">' + note + '</p>';
       el.querySelector('svg').addEventListener('click', function (e) { var h = e.target.closest('[data-i]'); if (h) act(+h.dataset.i, false); });

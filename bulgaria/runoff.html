@@ -234,9 +234,9 @@ td.m { font-family: var(--f-mono); }
 .layernav a[aria-current="page"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 </style>
 
-<div class="wrap">
+<style>.pgnav{display:flex;justify-content:space-between;align-items:center;gap:12px}.pgnav .lang{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;font:500 14px var(--f-body);color:var(--ink);text-underline-offset:3px}</style><div class="wrap">
   <header>
-    <nav class="pgnav"><a class="back" href="../">&larr; All elections</a></nav>
+    <nav class="pgnav"><a class="back" href="../">&larr; All elections</a><a class="lang" href="runoff-bg.html" lang="bg" hreflang="bg">Български</a></nav>
         <div id="intro-host" hidden></div>
     <p class="kicker" id="mapstart">Bulgaria · presidential runoff · November 1, 2026</p>
     <h1>Bulgaria, by land and by people</h1>
@@ -827,7 +827,7 @@ var el=document.getElementById("th");function draw(){var o=calc(+el.value);docum
     recolor();
   }
   if (PR) { document.getElementById('mWin').addEventListener('click', function () { track('color', 'winner'); setMode(0); }); document.getElementById('mSw').addEventListener('click', function () { track('color', 'swing'); setMode(1); }); document.getElementById('swcap').textContent = SWCAP; }
-  (function(){document.getElementById("layernav").innerHTML=[["index.html", "April parliament", false], ["runoff.html", "Presidential runoff", true], ["runoff-bg.html", "Български", false]].map(function(a){return '<a href="'+a[0]+'"'+(a[2]?' aria-current="page"':"")+'>'+a[1]+"</a>"}).join("")})();
+  (function(){document.getElementById("layernav").innerHTML=[["index.html?map", "April parliament", false], ["runoff.html?map", "Presidential runoff", true]].map(function(a){return '<a href="'+a[0]+'"'+(a[2]?' aria-current="page"':"")+'>'+a[1]+"</a>"}).join("")})();
   /* ---------- charts: density vs the vote, and who grows or shrinks ---------- */
   (function () {
     var V = META.votes, KM = META.km2, PK = META.pickers || [];
