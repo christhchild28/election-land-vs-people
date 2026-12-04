@@ -10,7 +10,7 @@ Interactive election cartograms. Each page opens on a country's real map; tap a 
 | [`brazil/`](brazil/) | 2026 presidential runoff | ~250,000 registered voters | 27 states |
 | [`bulgaria/`](bulgaria/) | April 2026 parliamentary and November 2026 presidential runoff (English, Bulgarian) | 10,000 registered voters | 31 electoral districts |
 | [`new-zealand/`](new-zealand/) | 2026 general (preliminary, official 27 Nov) | population | 64 general + 7 Māori electorates ([`maori/`](new-zealand/maori/)) |
-| [`trinidad-tobago/`](trinidad-tobago/) | 2025 general | population | 41 constituencies |
+| [`trinidad-tobago/`](trinidad-tobago/) | 2025 general | registered electors, or ballots cast | 41 constituencies |
 | [`spain/what-if/`](spain/what-if/) | 2026 general (provisional) | map of regions, 30 voter groups | 19 regions |
 
 Each page is a single standalone HTML file (D3 7.9.0 from cdnjs, Google Fonts). No build step is needed to host them.
@@ -38,7 +38,7 @@ Full source notes are in each page's footnote. Summary:
 - Sofia's three districts and Plovdiv city are separated using polling-station locations, so those inner lines are approximate. Votes from abroad are not on the map.
 
 **Trinidad and Tobago**
-- Constituency results for 2025. Swing is missing for Tobago constituencies.
+- Final EBC results for 2025 and 2020. Seven constituencies have no swing (no UNC candidate, or Tobago). Boundaries are simplified.
 
 **Spain: what if only … had voted?** (`spain/what-if/`)
 - Group estimates come from CIS microdata (study 3584 for 2026, study 3411 for 2023), scaled so each region matches its actual provisional or final result. The scaling assumes the survey's error was the same in every group. Estimates, not official results; groups with fewer than 100 interviews in a region are flagged and under 30 are not shown.

@@ -1,0 +1,2236 @@
+{
+"SJP": {
+"name": "Aranguez/St. Joseph",
+"el": 28873,
+"valid": 17291,
+"rej": 50,
+"ballots": 17341,
+"P": {
+"UNC": 9908,
+"PNM": 6672,
+"TPP": 0,
+"Other": 711
+},
+"cand": [
+[
+"Devesh Maharaj",
+"UNC",
+9908,
+1369,
+false
+],
+[
+"Terrence Deyalsingh",
+"PNM",
+6672,
+-2690,
+true
+],
+[
+"Anthony Dolland",
+"PF",
+350,
+null,
+false
+],
+[
+"Gary Griffith",
+"NTA",
+334,
+null,
+false
+],
+[
+"Marcus Ramkissoon",
+"THC",
+27,
+-3,
+false
+]
+],
+"win": "UNC",
+"margin": 3236,
+"w20": "PNM",
+"sw": 11.624561925796016,
+"old": "St. Joseph",
+"island": "Trinidad",
+"y": {
+"unc": 8539,
+"pnm": 9362,
+"valid": 18151,
+"rej": 42
+}
+},
+"ARI": {
+"name": "Arima",
+"el": 28802,
+"valid": 14123,
+"rej": 46,
+"ballots": 14169,
+"P": {
+"UNC": 6356,
+"PNM": 7055,
+"TPP": 0,
+"Other": 712
+},
+"cand": [
+[
+"Penelope Beckles",
+"PNM",
+7055,
+-2238,
+true
+],
+[
+"Nigel Moses",
+"UNC",
+6356,
+2451,
+false
+],
+[
+"Jemima Lezama-Redhead",
+"PF",
+520,
+null,
+false
+],
+[
+"Shekinah Sirju",
+"NTA",
+154,
+null,
+false
+],
+[
+"Nalini Dial",
+"NCT",
+38,
+-10,
+false
+]
+],
+"win": "PNM",
+"margin": 699,
+"w20": "PNM",
+"sw": 17.54314657772808,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 3905,
+"pnm": 9293,
+"valid": 13458,
+"rej": 30
+}
+},
+"LBW": {
+"name": "Arouca/Lopinot",
+"el": 28493,
+"valid": 16340,
+"rej": 41,
+"ballots": 16381,
+"P": {
+"UNC": 7699,
+"PNM": 7958,
+"TPP": 0,
+"Other": 683
+},
+"cand": [
+[
+"Marvin Gonzales",
+"PNM",
+7958,
+-1650,
+true
+],
+[
+"Natalie Chaitan-Maharaj",
+"UNC",
+7699,
+4112,
+false
+],
+[
+"Kenny Lee",
+"PF",
+537,
+null,
+false
+],
+[
+"Nicolene Taylor-Chinchamee",
+"NTA",
+146,
+null,
+false
+]
+],
+"win": "PNM",
+"margin": 259,
+"w20": "PNM",
+"sw": 16.776768937292914,
+"old": "Lopinot/Bon Air West",
+"island": "Trinidad",
+"y": {
+"unc": 3587,
+"pnm": 9608,
+"valid": 17135,
+"rej": 36
+}
+},
+"BSJ": {
+"name": "Barataria/San Juan",
+"el": 25183,
+"valid": 14118,
+"rej": 36,
+"ballots": 14154,
+"P": {
+"UNC": 8877,
+"PNM": 4742,
+"TPP": 0,
+"Other": 499
+},
+"cand": [
+[
+"Saddam Hosein",
+"UNC",
+8877,
+577,
+true
+],
+[
+"Muhammad Ibrahim",
+"PNM",
+4742,
+-2498,
+false
+],
+[
+"Steffon Boodooram",
+"PF",
+365,
+null,
+false
+],
+[
+"Da Vvian Bain",
+"NTA",
+97,
+null,
+false
+],
+[
+"Joshua Faltine",
+"APP",
+37,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 4135,
+"w20": "UNC",
+"sw": 11.27806376740988,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 8300,
+"pnm": 7240,
+"valid": 15744,
+"rej": 27
+}
+},
+"CNC": {
+"name": "Caroni Central",
+"el": 31460,
+"valid": 18431,
+"rej": 46,
+"ballots": 18477,
+"P": {
+"UNC": 12663,
+"PNM": 4854,
+"TPP": 0,
+"Other": 914
+},
+"cand": [
+[
+"David Lee",
+"UNC",
+12663,
+1152,
+false
+],
+[
+"Adam Hosein",
+"PNM",
+4854,
+-2036,
+false
+],
+[
+"Andrew Hosein",
+"PF",
+914,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 7809,
+"w20": "UNC",
+"sw": 8.793019938583924,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 11511,
+"pnm": 6890,
+"valid": 18646,
+"rej": 31
+}
+},
+"CNE": {
+"name": "Caroni East",
+"el": 30208,
+"valid": 17325,
+"rej": 40,
+"ballots": 17365,
+"P": {
+"UNC": 14007,
+"PNM": 2757,
+"TPP": 0,
+"Other": 561
+},
+"cand": [
+[
+"Rishad Seecheran",
+"UNC",
+14007,
+1189,
+true
+],
+[
+"Leena Rampersad",
+"PNM",
+2757,
+-1514,
+false
+],
+[
+"Danielle Grell",
+"PF",
+561,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 11250,
+"w20": "UNC",
+"sw": 7.885996660802527,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 12818,
+"pnm": 4271,
+"valid": 17385,
+"rej": 30
+}
+},
+"CGE": {
+"name": "Chaguanas East",
+"el": 27728,
+"valid": 16073,
+"rej": 37,
+"ballots": 16110,
+"P": {
+"UNC": 10097,
+"PNM": 5317,
+"TPP": 0,
+"Other": 659
+},
+"cand": [
+[
+"Vandana Mohit",
+"UNC",
+10097,
+1129,
+true
+],
+[
+"Richie Sookhai",
+"PNM",
+5317,
+-2565,
+false
+],
+[
+"Afifah Mohammed",
+"PF",
+487,
+null,
+false
+],
+[
+"Norman Dindial",
+"NTA",
+125,
+null,
+false
+],
+[
+"Ernesto Singh",
+"IND",
+47,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 4780,
+"w20": "UNC",
+"sw": 11.688637856913157,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 8968,
+"pnm": 7882,
+"valid": 17070,
+"rej": 53
+}
+},
+"CGW": {
+"name": "Chaguanas West",
+"el": 29043,
+"valid": 18002,
+"rej": 44,
+"ballots": 18046,
+"P": {
+"UNC": 16013,
+"PNM": 1390,
+"TPP": 0,
+"Other": 599
+},
+"cand": [
+[
+"Colin Neil Gosine",
+"UNC",
+16013,
+181,
+false
+],
+[
+"Winston Mahabir",
+"PNM",
+1390,
+-488,
+false
+],
+[
+"Marsha George",
+"PF",
+599,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 14623,
+"w20": "UNC",
+"sw": 1.5237169723310295,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 15832,
+"pnm": 1878,
+"valid": 17848,
+"rej": 48
+}
+},
+"PAP": {
+"name": "Claxton Bay",
+"el": 26078,
+"valid": 15433,
+"rej": 34,
+"ballots": 15467,
+"P": {
+"UNC": 9969,
+"PNM": 4934,
+"TPP": 0,
+"Other": 530
+},
+"cand": [
+[
+"Hansen Narinesingh",
+"UNC",
+9969,
+1100,
+false
+],
+[
+"Mukesh Ramsingh",
+"PNM",
+4934,
+-2423,
+false
+],
+[
+"Thelston Jagoo",
+"PF",
+530,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 5035,
+"w20": "UNC",
+"sw": 11.752186766755363,
+"old": "Pointe-a-Pierre",
+"island": "Trinidad",
+"y": {
+"unc": 8869,
+"pnm": 7357,
+"valid": 16578,
+"rej": 37
+}
+},
+"CVN": {
+"name": "Couva North",
+"el": 30681,
+"valid": 18022,
+"rej": 42,
+"ballots": 18064,
+"P": {
+"UNC": 13201,
+"PNM": 3094,
+"TPP": 0,
+"Other": 1727
+},
+"cand": [
+[
+"Jearlean John",
+"UNC",
+13201,
+568,
+false
+],
+[
+"Brent Maraj",
+"PNM",
+3094,
+-2128,
+false
+],
+[
+"Mickela Panday",
+"PF",
+1727,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 10107,
+"w20": "UNC",
+"sw": 7.695370287587461,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 12633,
+"pnm": 5222,
+"valid": 18213,
+"rej": 25
+}
+},
+"CVS": {
+"name": "Couva South",
+"el": 30975,
+"valid": 17840,
+"rej": 41,
+"ballots": 17881,
+"P": {
+"UNC": 13122,
+"PNM": 3763,
+"TPP": 0,
+"Other": 955
+},
+"cand": [
+[
+"Barry Shiva Padarath",
+"UNC",
+13122,
+525,
+false
+],
+[
+"Aaron Mohammed",
+"PNM",
+3763,
+-1779,
+false
+],
+[
+"Imran Gokool",
+"PF",
+955,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 9359,
+"w20": "UNC",
+"sw": 6.896317038761154,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 12597,
+"pnm": 5542,
+"valid": 18245,
+"rej": 36
+}
+},
+"CMZ": {
+"name": "Cumuto/Manzanilla",
+"el": 30776,
+"valid": 18390,
+"rej": 57,
+"ballots": 18447,
+"P": {
+"UNC": 12559,
+"PNM": 5393,
+"TPP": 0,
+"Other": 438
+},
+"cand": [
+[
+"Shivanna Sam",
+"UNC",
+12559,
+1658,
+false
+],
+[
+"Sanjiv Boodhu",
+"PNM",
+5393,
+-2164,
+false
+],
+[
+"Valene Teelucksingh",
+"PF",
+438,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 7166,
+"w20": "UNC",
+"sw": 10.518748125502327,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 10901,
+"pnm": 7557,
+"valid": 18651,
+"rej": 51
+}
+},
+"DMC": {
+"name": "Diego Martin Central",
+"el": 29623,
+"valid": 13095,
+"rej": 55,
+"ballots": 13150,
+"P": {
+"UNC": 4600,
+"PNM": 7409,
+"TPP": 0,
+"Other": 1086
+},
+"cand": [
+[
+"Symon De Nobriga",
+"PNM",
+7409,
+-3218,
+true
+],
+[
+"Keron Thomas",
+"UNC",
+4600,
+1908,
+false
+],
+[
+"Russell Chan",
+"NTA",
+1086,
+null,
+false
+]
+],
+"win": "PNM",
+"margin": 2809,
+"w20": "PNM",
+"sw": 17.046476825331766,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 2692,
+"pnm": 10627,
+"valid": 14286,
+"rej": 60
+}
+},
+"DMN": {
+"name": "Diego Martin North/East",
+"el": 29869,
+"valid": 12563,
+"rej": 51,
+"ballots": 12614,
+"P": {
+"UNC": 0,
+"PNM": 7064,
+"TPP": 0,
+"Other": 5499
+},
+"cand": [
+[
+"Colm Peter Imbert",
+"PNM",
+7064,
+-3154,
+true
+],
+[
+"Brendon Butts",
+"PEP",
+3525,
+3089,
+false
+],
+[
+"Chelsie Sedeno",
+"PF",
+708,
+null,
+false
+],
+[
+"Salim George",
+"NTA",
+565,
+null,
+false
+],
+[
+"Garvin Edward Timothy Nicholas",
+"MND",
+560,
+351,
+false
+],
+[
+"Christine Soden",
+"APP",
+141,
+null,
+false
+]
+],
+"win": "PNM",
+"margin": 3539,
+"w20": "PNM",
+"sw": null,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 2827,
+"pnm": 10218,
+"valid": 13823,
+"rej": 35
+}
+},
+"DMW": {
+"name": "Diego Martin West",
+"el": 29967,
+"valid": 12296,
+"rej": 62,
+"ballots": 12358,
+"P": {
+"UNC": 0,
+"PNM": 7703,
+"TPP": 0,
+"Other": 4593
+},
+"cand": [
+[
+"Hans Des Vignes",
+"PNM",
+7703,
+-3088,
+false
+],
+[
+"Janice Learmond-Criqui",
+"PEP",
+3257,
+null,
+false
+],
+[
+"Marsha Loraine Walker",
+"NTA",
+1336,
+null,
+false
+]
+],
+"win": "PNM",
+"margin": 4446,
+"w20": "PNM",
+"sw": null,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 2569,
+"pnm": 10791,
+"valid": 13909,
+"rej": 39
+}
+},
+"FZB": {
+"name": "Fyzabad",
+"el": 27471,
+"valid": 16389,
+"rej": 33,
+"ballots": 16422,
+"P": {
+"UNC": 11396,
+"PNM": 4454,
+"TPP": 0,
+"Other": 539
+},
+"cand": [
+[
+"Davendranath Tancoo",
+"UNC",
+11396,
+546,
+false
+],
+[
+"Kheron Khan",
+"PNM",
+4454,
+-2434,
+false
+],
+[
+"Naomi Gopeesingh",
+"PF",
+539,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 6942,
+"w20": "UNC",
+"sw": 10.17817309499315,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 10850,
+"pnm": 6888,
+"valid": 18008,
+"rej": 37
+}
+},
+"LBA": {
+"name": "La Brea",
+"el": 26616,
+"valid": 13753,
+"rej": 71,
+"ballots": 13824,
+"P": {
+"UNC": 7001,
+"PNM": 6262,
+"TPP": 0,
+"Other": 490
+},
+"cand": [
+[
+"Clyde Elder",
+"UNC",
+7001,
+1266,
+false
+],
+[
+"Randall Mitchell",
+"PNM",
+6262,
+-3080,
+false
+],
+[
+"Carla Garcia",
+"PF",
+413,
+null,
+false
+],
+[
+"Renision Jeffrey",
+"APP",
+53,
+null,
+false
+],
+[
+"Francis Morean",
+"HM",
+24,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 739,
+"w20": "PNM",
+"sw": 14.322170412086043,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 5735,
+"pnm": 9342,
+"valid": 15500,
+"rej": 71
+}
+},
+"LHT": {
+"name": "La Horquetta/Talparo",
+"el": 29061,
+"valid": 16906,
+"rej": 54,
+"ballots": 16960,
+"P": {
+"UNC": 9585,
+"PNM": 6712,
+"TPP": 0,
+"Other": 609
+},
+"cand": [
+[
+"Phillip Watts",
+"UNC",
+9585,
+1792,
+false
+],
+[
+"Foster Cummings",
+"PNM",
+6712,
+-3002,
+true
+],
+[
+"Rekeisha Francois",
+"PF",
+502,
+null,
+false
+],
+[
+"Alvin Cudjoe",
+"NTA",
+107,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 2873,
+"w20": "PNM",
+"sw": 13.938293086130212,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 7793,
+"pnm": 9714,
+"valid": 17652,
+"rej": 46
+}
+},
+"LVM": {
+"name": "Laventille East/Morvant",
+"el": 25231,
+"valid": 9759,
+"rej": 23,
+"ballots": 9782,
+"P": {
+"UNC": 3270,
+"PNM": 5837,
+"TPP": 0,
+"Other": 652
+},
+"cand": [
+[
+"Christian Birchwood",
+"PNM",
+5837,
+-4519,
+false
+],
+[
+"Robert Mitchell",
+"UNC",
+3270,
+1305,
+false
+],
+[
+"Christopher Alexander",
+"PF",
+577,
+null,
+false
+],
+[
+"Steve Stephens",
+"APP",
+75,
+null,
+false
+]
+],
+"win": "PNM",
+"margin": 2567,
+"w20": "PNM",
+"sw": 20.334349465506037,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 1965,
+"pnm": 10356,
+"valid": 12529,
+"rej": 39
+}
+},
+"LVW": {
+"name": "Laventille West",
+"el": 25147,
+"valid": 8816,
+"rej": 36,
+"ballots": 8852,
+"P": {
+"UNC": 2291,
+"PNM": 6096,
+"TPP": 0,
+"Other": 429
+},
+"cand": [
+[
+"Kareem Marcelle",
+"PNM",
+6096,
+-3214,
+false
+],
+[
+"Rodney Stowe",
+"UNC",
+2291,
+967,
+false
+],
+[
+"Nathaniel Thomas",
+"PF",
+429,
+null,
+false
+]
+],
+"win": "PNM",
+"margin": 3805,
+"w20": "PNM",
+"sw": 14.234789619213368,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 1324,
+"pnm": 9310,
+"valid": 11149,
+"rej": 34
+}
+},
+"DBO": {
+"name": "Malabar/Mausica",
+"el": 29515,
+"valid": 15962,
+"rej": 40,
+"ballots": 16002,
+"P": {
+"UNC": 7437,
+"PNM": 7691,
+"TPP": 0,
+"Other": 834
+},
+"cand": [
+[
+"Dominic Kevon Nicholas Romain",
+"PNM",
+7691,
+-4173,
+false
+],
+[
+"Dominic Smith",
+"UNC",
+7437,
+1654,
+false
+],
+[
+"Anita Hankey",
+"PF",
+834,
+null,
+false
+]
+],
+"win": "PNM",
+"margin": 254,
+"w20": "PNM",
+"sw": 16.29926646177114,
+"old": "D’Abadie/O’Meara",
+"island": "Trinidad",
+"y": {
+"unc": 5783,
+"pnm": 11864,
+"valid": 17786,
+"rej": 58
+}
+},
+"MYO": {
+"name": "Mayaro",
+"el": 29346,
+"valid": 15969,
+"rej": 61,
+"ballots": 16030,
+"P": {
+"UNC": 11241,
+"PNM": 4381,
+"TPP": 0,
+"Other": 347
+},
+"cand": [
+[
+"Wilfred Nicholas Morris",
+"UNC",
+11241,
+648,
+false
+],
+[
+"Beatrice Bridgelal",
+"PNM",
+4381,
+-2848,
+false
+],
+[
+"Brittney Williams",
+"PF",
+347,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 6860,
+"w20": "UNC",
+"sw": 12.111251682130787,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 10593,
+"pnm": 7229,
+"valid": 17955,
+"rej": 81
+}
+},
+"MGT": {
+"name": "Moruga/Tableland",
+"el": 29744,
+"valid": 19347,
+"rej": 101,
+"ballots": 19448,
+"P": {
+"UNC": 11083,
+"PNM": 7983,
+"TPP": 0,
+"Other": 281
+},
+"cand": [
+[
+"Michelle Diane Benjamin",
+"UNC",
+11083,
+549,
+true
+],
+[
+"Lisa Atwater",
+"PNM",
+7983,
+-1479,
+false
+],
+[
+"Trivet Phillip",
+"PF",
+281,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 3100,
+"w20": "UNC",
+"sw": 5.341058367208464,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 10534,
+"pnm": 9462,
+"valid": 20071,
+"rej": 70
+}
+},
+"NPA": {
+"name": "Naparima",
+"el": 27150,
+"valid": 15761,
+"rej": 38,
+"ballots": 15799,
+"P": {
+"UNC": 13649,
+"PNM": 1650,
+"TPP": 0,
+"Other": 462
+},
+"cand": [
+[
+"Narendra Roopnarine",
+"UNC",
+13649,
+343,
+false
+],
+[
+"Sarah Nangoo",
+"PNM",
+1650,
+-1036,
+false
+],
+[
+"Fariyal Mohammed-Lalchan",
+"PF",
+462,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 11999,
+"w20": "UNC",
+"sw": 4.8613760277765925,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 13306,
+"pnm": 2686,
+"valid": 15992,
+"rej": 54
+}
+},
+"OPE": {
+"name": "Oropouche East",
+"el": 28092,
+"valid": 16684,
+"rej": 58,
+"ballots": 16742,
+"P": {
+"UNC": 13649,
+"PNM": 2264,
+"TPP": 0,
+"Other": 771
+},
+"cand": [
+[
+"Roodal Moonilal",
+"UNC",
+13649,
+-88,
+true
+],
+[
+"Richard Ragbir",
+"PNM",
+2264,
+-1152,
+false
+],
+[
+"Danny Jadoonanan",
+"PF",
+771,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 11385,
+"w20": "UNC",
+"sw": 4.03439939748268,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 13737,
+"pnm": 3416,
+"valid": 17153,
+"rej": 52
+}
+},
+"OPW": {
+"name": "Oropouche West",
+"el": 25429,
+"valid": 14682,
+"rej": 52,
+"ballots": 14734,
+"P": {
+"UNC": 11882,
+"PNM": 2349,
+"TPP": 0,
+"Other": 451
+},
+"cand": [
+[
+"Lackram Bodoe",
+"UNC",
+11882,
+347,
+false
+],
+[
+"Shawn Dube",
+"PNM",
+2349,
+-1359,
+false
+],
+[
+"Alisha Mohammed",
+"PF",
+451,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 9533,
+"w20": "UNC",
+"sw": 7.205128288994523,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 11535,
+"pnm": 3708,
+"valid": 15493,
+"rej": 41
+}
+},
+"PFT": {
+"name": "Point Fortin",
+"el": 26470,
+"valid": 14086,
+"rej": 65,
+"ballots": 14151,
+"P": {
+"UNC": 7293,
+"PNM": 6509,
+"TPP": 0,
+"Other": 284
+},
+"cand": [
+[
+"Ernesto Raymond Kesar",
+"UNC",
+7293,
+1532,
+false
+],
+[
+"Kennedy Richards Jr",
+"PNM",
+6509,
+-2767,
+true
+],
+[
+"Errol Fabien",
+"NTA",
+203,
+null,
+false
+],
+[
+"Sheldon Khan",
+"APP",
+81,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 784,
+"w20": "PNM",
+"sw": 14.005765803895029,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 5761,
+"pnm": 9276,
+"valid": 15660,
+"rej": 36
+}
+},
+"PSA": {
+"name": "Port of Spain North/St. Ann’s West",
+"el": 25670,
+"valid": 10761,
+"rej": 48,
+"ballots": 10809,
+"P": {
+"UNC": 0,
+"PNM": 7243,
+"TPP": 0,
+"Other": 3518
+},
+"cand": [
+[
+"Stuart Young",
+"PNM",
+7243,
+-2232,
+true
+],
+[
+"Phillip Edward Alexander",
+"PEP",
+2597,
+2212,
+false
+],
+[
+"Vivian Johnson",
+"IND",
+478,
+null,
+false
+],
+[
+"Richard Thomas",
+"NTA",
+443,
+null,
+false
+]
+],
+"win": "PNM",
+"margin": 4646,
+"w20": "PNM",
+"sw": null,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 1705,
+"pnm": 9475,
+"valid": 11639,
+"rej": 47
+}
+},
+"PSS": {
+"name": "Port of Spain South",
+"el": 25534,
+"valid": 9180,
+"rej": 35,
+"ballots": 9215,
+"P": {
+"UNC": 0,
+"PNM": 5523,
+"TPP": 0,
+"Other": 3657
+},
+"cand": [
+[
+"Keith C Scotland",
+"PNM",
+5523,
+-2676,
+true
+],
+[
+"Kirt Sinnette",
+"COP",
+2218,
+null,
+false
+],
+[
+"Dr. Winzy Adams",
+"PF",
+670,
+null,
+false
+],
+[
+"Gail Gonsalves Castanada",
+"NTA",
+352,
+null,
+false
+],
+[
+"Fuad Abu Bakr",
+"NNV",
+268,
+121,
+false
+],
+[
+"Kezel Jackson",
+"APP",
+149,
+null,
+false
+]
+],
+"win": "PNM",
+"margin": 3305,
+"w20": "PNM",
+"sw": null,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 1850,
+"pnm": 8199,
+"valid": 10452,
+"rej": 26
+}
+},
+"PCT": {
+"name": "Princes Town",
+"el": 27774,
+"valid": 15702,
+"rej": 49,
+"ballots": 15751,
+"P": {
+"UNC": 11852,
+"PNM": 3340,
+"TPP": 0,
+"Other": 510
+},
+"cand": [
+[
+"Aiyna Ali",
+"UNC",
+11852,
+572,
+false
+],
+[
+"Rocklyn Mohammed",
+"PNM",
+3340,
+-1368,
+false
+],
+[
+"Sacha Mangroo",
+"PF",
+510,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 8512,
+"w20": "UNC",
+"sw": 6.817119810348082,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 11280,
+"pnm": 4708,
+"valid": 16197,
+"rej": 32
+}
+},
+"SFE": {
+"name": "San Fernando East",
+"el": 25667,
+"valid": 13863,
+"rej": 61,
+"ballots": 13924,
+"P": {
+"UNC": 6344,
+"PNM": 7017,
+"TPP": 0,
+"Other": 502
+},
+"cand": [
+[
+"Brian Hayden Manning",
+"PNM",
+7017,
+-2845,
+true
+],
+[
+"John Michael Ali Bocas",
+"UNC",
+6344,
+1655,
+false
+],
+[
+"Kenrick Serrette",
+"PF",
+502,
+null,
+false
+]
+],
+"win": "PNM",
+"margin": 673,
+"w20": "PNM",
+"sw": 15.348086091769952,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 4689,
+"pnm": 9862,
+"valid": 14551,
+"rej": 38
+}
+},
+"SFW": {
+"name": "San Fernando West",
+"el": 25378,
+"valid": 14518,
+"rej": 65,
+"ballots": 14583,
+"P": {
+"UNC": 7341,
+"PNM": 6638,
+"TPP": 0,
+"Other": 539
+},
+"cand": [
+[
+"Michael Dowlath",
+"UNC",
+7341,
+587,
+false
+],
+[
+"Faris Al-Rawi",
+"PNM",
+6638,
+-1821,
+true
+],
+[
+"Nnika Ramnanan",
+"PF",
+450,
+null,
+false
+],
+[
+"Kevin Sarran",
+"NTA",
+44,
+null,
+false
+],
+[
+"Denile Joseph",
+"APP",
+28,
+null,
+false
+],
+[
+"Katryna Browne",
+"NCT",
+17,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 703,
+"w20": "PNM",
+"sw": 7.894296229189092,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 6754,
+"pnm": 8459,
+"valid": 15576,
+"rej": 31
+}
+},
+"SPA": {
+"name": "Siparia",
+"el": 29096,
+"valid": 16686,
+"rej": 54,
+"ballots": 16740,
+"P": {
+"UNC": 13900,
+"PNM": 2412,
+"TPP": 0,
+"Other": 374
+},
+"cand": [
+[
+"Kamla Persad-Bissessar",
+"UNC",
+13900,
+413,
+true
+],
+[
+"Natasha Mohammed",
+"PNM",
+2412,
+-1443,
+false
+],
+[
+"Judy Sookdeo",
+"PF",
+374,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 11488,
+"w20": "UNC",
+"sw": 6.653338061420428,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 13487,
+"pnm": 3855,
+"valid": 17342,
+"rej": 56
+}
+},
+"SAE": {
+"name": "St. Ann’s East",
+"el": 30113,
+"valid": 13492,
+"rej": 53,
+"ballots": 13545,
+"P": {
+"UNC": 0,
+"PNM": 7515,
+"TPP": 0,
+"Other": 5977
+},
+"cand": [
+[
+"Nyan Gadsby-Dolly",
+"PNM",
+7515,
+-3464,
+true
+],
+[
+"Gerrard Small",
+"COP",
+4263,
+null,
+false
+],
+[
+"Kerron Brathwaite",
+"PF",
+1242,
+null,
+false
+],
+[
+"Jason Reece-Roper",
+"NTA",
+472,
+null,
+false
+]
+],
+"win": "PNM",
+"margin": 3252,
+"w20": "PNM",
+"sw": null,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 3438,
+"pnm": 10979,
+"valid": 14744,
+"rej": 46
+}
+},
+"SAG": {
+"name": "St. Augustine",
+"el": 28397,
+"valid": 17168,
+"rej": 41,
+"ballots": 17209,
+"P": {
+"UNC": 12664,
+"PNM": 3865,
+"TPP": 0,
+"Other": 639
+},
+"cand": [
+[
+"Khadijah Ameen",
+"UNC",
+12664,
+721,
+true
+],
+[
+"Renuka Sagramsingh-Sooklal",
+"PNM",
+3865,
+-1399,
+false
+],
+[
+"Daniel Maharaj",
+"PF",
+481,
+null,
+false
+],
+[
+"Vera Dookie-Ramlal",
+"NTA",
+129,
+null,
+false
+],
+[
+"Christopher Mathura",
+"THC",
+29,
+-4,
+false
+]
+],
+"win": "UNC",
+"margin": 8799,
+"w20": "UNC",
+"sw": 6.719410726051092,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 11943,
+"pnm": 5264,
+"valid": 17663,
+"rej": 42
+}
+},
+"TBQ": {
+"name": "Tabaquite",
+"el": 28876,
+"valid": 15719,
+"rej": 46,
+"ballots": 15765,
+"P": {
+"UNC": 11615,
+"PNM": 3436,
+"TPP": 0,
+"Other": 668
+},
+"cand": [
+[
+"Sean Sobers",
+"UNC",
+11615,
+175,
+false
+],
+[
+"Marisha Alvarado",
+"PNM",
+3436,
+-1773,
+false
+],
+[
+"Amzad Mohammed",
+"PF",
+668,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 8179,
+"w20": "UNC",
+"sw": 7.548591891689377,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 11440,
+"pnm": 5209,
+"valid": 16870,
+"rej": 48
+}
+},
+"TBE": {
+"name": "Tobago East",
+"el": 23852,
+"valid": 12509,
+"rej": 33,
+"ballots": 12542,
+"P": {
+"UNC": 0,
+"PNM": 4396,
+"TPP": 7144,
+"Other": 969
+},
+"cand": [
+[
+"David Thomas",
+"TPP",
+7144,
+null,
+false
+],
+[
+"Ayanna Webster-Roy",
+"PNM",
+4396,
+-2732,
+true
+],
+[
+"Watson Duke",
+"PDP",
+788,
+-5078,
+false
+],
+[
+"Wade Caruth",
+"PF",
+99,
+null,
+false
+],
+[
+"Gerard Balfour",
+"IDA",
+82,
+null,
+false
+]
+],
+"win": "TPP",
+"margin": 2748,
+"w20": "PNM",
+"sw": null,
+"old": null,
+"island": "Tobago",
+"y": {
+"unc": null,
+"pnm": 7128,
+"valid": 13074,
+"rej": 39
+}
+},
+"TBW": {
+"name": "Tobago West",
+"el": 28863,
+"valid": 14324,
+"rej": 55,
+"ballots": 14379,
+"P": {
+"UNC": 0,
+"PNM": 6604,
+"TPP": 6713,
+"Other": 1007
+},
+"cand": [
+[
+"Joel Sampson",
+"TPP",
+6713,
+null,
+false
+],
+[
+"Shamfa Cudjoe Lewis",
+"PNM",
+6604,
+-2598,
+true
+],
+[
+"Curtis Douglas",
+"PDP",
+608,
+-3894,
+false
+],
+[
+"Aretha Clarke",
+"PF",
+154,
+null,
+false
+],
+[
+"Dexter James",
+"APP",
+87,
+null,
+false
+],
+[
+"Kaye Trotman",
+"IDA",
+61,
+null,
+false
+],
+[
+"Leroy George",
+"IND",
+38,
+null,
+false
+],
+[
+"Nickocy Darias Phillips",
+"UTP",
+37,
+-3,
+false
+],
+[
+"Ricardo Phillips",
+"CARM",
+22,
+null,
+false
+]
+],
+"win": "TPP",
+"margin": 109,
+"w20": "PNM",
+"sw": null,
+"old": null,
+"island": "Tobago",
+"y": {
+"unc": null,
+"pnm": 9202,
+"valid": 13787,
+"rej": 24
+}
+},
+"TSG": {
+"name": "Toco/Sangre Grande",
+"el": 31186,
+"valid": 17619,
+"rej": 72,
+"ballots": 17691,
+"P": {
+"UNC": 9728,
+"PNM": 7363,
+"TPP": 0,
+"Other": 528
+},
+"cand": [
+[
+"Wayne Sturge",
+"UNC",
+9728,
+2425,
+false
+],
+[
+"Roger Monroe",
+"PNM",
+7363,
+-3331,
+true
+],
+[
+"Elizabeth Wharton",
+"PF",
+385,
+null,
+false
+],
+[
+"Christine Newallo-Hosein",
+"NTA",
+143,
+null,
+false
+]
+],
+"win": "UNC",
+"margin": 2365,
+"w20": "PNM",
+"sw": 16.04641625922889,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 7303,
+"pnm": 10694,
+"valid": 18163,
+"rej": 63
+}
+},
+"ARO": {
+"name": "Trincity/Maloney",
+"el": 28953,
+"valid": 15288,
+"rej": 62,
+"ballots": 15350,
+"P": {
+"UNC": 4443,
+"PNM": 9858,
+"TPP": 0,
+"Other": 987
+},
+"cand": [
+[
+"Camille Robinson-Regis",
+"PNM",
+9858,
+-2839,
+true
+],
+[
+"Richard Smith",
+"UNC",
+4443,
+1675,
+false
+],
+[
+"Jamel Hunte",
+"PF",
+987,
+null,
+false
+]
+],
+"win": "PNM",
+"margin": 5415,
+"w20": "PNM",
+"sw": 14.391550957471702,
+"old": "Arouca/Maloney",
+"island": "Trinidad",
+"y": {
+"unc": 2768,
+"pnm": 12697,
+"valid": 15465,
+"rej": 57
+}
+},
+"TPA": {
+"name": "Tunapuna",
+"el": 27485,
+"valid": 15977,
+"rej": 37,
+"ballots": 16014,
+"P": {
+"UNC": 8466,
+"PNM": 6943,
+"TPP": 0,
+"Other": 568
+},
+"cand": [
+[
+"Roger Alexander",
+"UNC",
+8466,
+933,
+false
+],
+[
+"Esmond Irving Forde",
+"PNM",
+6943,
+-2517,
+true
+],
+[
+"Aleksei Henry",
+"PF",
+413,
+null,
+false
+],
+[
+"Savita Pierre",
+"NTA",
+127,
+null,
+false
+],
+[
+"Leshawn Gopee",
+"THC",
+28,
+-30,
+false
+]
+],
+"win": "UNC",
+"margin": 1523,
+"w20": "PNM",
+"sw": 10.342359328582699,
+"old": null,
+"island": "Trinidad",
+"y": {
+"unc": 7533,
+"pnm": 9460,
+"valid": 17279,
+"rej": 37
+}
+}
+}
