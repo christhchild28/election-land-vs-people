@@ -1,0 +1,107 @@
+{
+ "id": "tt-2025-electors",
+ "layer": "electors",
+ "state": {
+  "name": "Trinidad and Tobago",
+  "abbr": "TT",
+  "fips": "",
+  "people": "electors"
+ },
+ "geometry": {
+  "file": "../data/geometry.geojson"
+ },
+ "population": {
+  "format": "nz",
+  "file": "../data/population.csv"
+ },
+ "results": {
+  "file": "../data/results.csv"
+ },
+ "projection": {
+  "lon0": -61.2,
+  "lat0": 10.7
+ },
+ "hex": {
+  "unit": 5296,
+  "seed": 1,
+  "warp_grid": 0.01,
+  "warp_passes": 9
+ },
+ "lens": {
+  "start_county": "Port of Spain South",
+  "spacing": 0.9,
+  "scale": "auto",
+  "landmasses": true,
+  "state_buffer": 0.003
+ },
+ "template": "nz.template.html",
+ "kind_label": "Constituency",
+ "units_label": "constituencies",
+ "race": {
+  "office": "general election",
+  "date": "April 28, 2025"
+ },
+ "parties": [
+  {
+   "name": "UNC",
+   "key": "unc",
+   "light": "#e3b13a",
+   "dark": "#e8b94a"
+  },
+  {
+   "name": "PNM",
+   "key": "pnm",
+   "light": "#c4454f",
+   "dark": "#d4575f"
+  },
+  {
+   "name": "TPP",
+   "key": "tpp",
+   "light": "#2a9d8f",
+   "dark": "#35b0a1"
+  }
+ ],
+ "candidates": {
+  "a": {
+   "name": "UNC",
+   "ramp": "blue"
+  },
+  "b": {
+   "name": "PNM",
+   "ramp": "red"
+  }
+ },
+ "text": {
+  "source": "SOURCE_PLACEHOLDER",
+  "vocab": {
+   "unit": "constituency",
+   "units": "constituencies",
+   "measure": "registered electors"
+  }
+ },
+ "charts": {
+  "votes": "../data/votes.csv",
+  "pickers": [
+   [
+    "UNC",
+    "UNC",
+    "UNC"
+   ],
+   [
+    "PNM",
+    "PNM",
+    "PNM"
+   ],
+   [
+    "TPP",
+    "TPP",
+    "TPP"
+   ],
+   [
+    "Other",
+    "Other",
+    "Other"
+   ]
+  ]
+ }
+}
