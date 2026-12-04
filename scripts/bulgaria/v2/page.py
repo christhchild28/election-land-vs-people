@@ -5,6 +5,29 @@ NAMES={f['properties']['name']:f['properties']['bg'] for f in geo}
 old={m['id']:m for m in json.load(open('../D.json'))['mirs']};run=json.load(open('data/runoff.json'))
 OSW='https://www.osw.waw.pl/en/publikacje/analyses/2026-11-02/bulgarias-presidential-election-ruling-camp-consolidates-power'
 FILES={('general','en'):'index.html',('runoff','en'):'runoff.html',('general','bg'):'bg.html',('runoff','bg'):'runoff-bg.html'}
+def navfix(t,lang):
+    """Tabs land on the map (?map); the language link sits in the top bar, not among the election tabs. Clear leftover English on Bulgarian pages."""
+    def sub(a,b):
+        nonlocal t
+        if a not in t: sys.exit('navfix %s: no match for %r'%(lang,a[:90]))
+        t=t.replace(a,b)
+    m=re.search(r'getElementById\("layernav"\)\.innerHTML=(\[\[.*?\]\])\.map',t)
+    tabs=json.loads(m.group(1));other=tabs.pop()
+    for x in tabs: x[0]+='?map'
+    t=t[:m.start(1)]+json.dumps(tabs,ensure_ascii=False)+t[m.end(1):]
+    code='bg' if lang=='en' else 'en'
+    sub('&larr; %s</a>'%('All elections' if lang=='en' else 'Всички избори'),'&larr; %s</a><a class="lang" href="%s" lang="%s" hreflang="%s">%s</a>'%('All elections' if lang=='en' else 'Всички избори',other[0],code,code,other[1]))
+    sub('</head>' if '</head>' in t else '<div class="wrap">','<style>.pgnav{display:flex;justify-content:space-between;align-items:center;gap:12px}.pgnav .lang{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;font:500 14px var(--f-body);color:var(--ink);text-underline-offset:3px}</style>'+('</head>' if '</head>' in t else '<div class="wrap">'))
+    if lang=='bg':
+        for a,b in [('"s": "PB"','"s": "ПБ"'),('"s": "GERB"','"s": "ГЕРБ"'),
+            ('By Christian Theodore &middot;','Кристиан Теодор &middot;'),('>OSW, 2 Nov 2026</a>','>OSW, 2.11.2026</a>'),
+            ('aria-label="Close"','aria-label="Затвори"'),('aria-label="District details"','aria-label="Данни за района"'),('aria-label="Elections"','aria-label="Избори"'),
+            ('aria-label="Electorate layer"','aria-label="Избор"'),('aria-label="Lens mode"','aria-label="Режим на лещата"'),('aria-label="Map view"','aria-label="Изглед на картата"'),
+            ('aria-label="Open districts"','aria-label="Отворени райони"'),('aria-label="Party on the vertical axis"','aria-label="Партия по вертикалата"'),
+            ('aria-label="Scatter of people per square kilometre against \' + esc(sel) + \' share of the vote, by district"','aria-label="Избиратели на km² спрямо дела на \' + esc(sel) + \', по райони"')]:
+            if a in t: t=t.replace(a,b)
+        t=re.sub(r'aria-label="Bulgaria district map of the 2026 [^"]*"','aria-label="Карта на районите в България. „Избиратели“ преоразмерява всеки район по избиратели. Следва таблица на всички райони."',t)
+    return t
 def build(layer,lang):
     t=open(layer+'/index.html',encoding='utf-8').read()
     T=lambda en,bg:en if lang=='en' else bg
@@ -143,6 +166,7 @@ var el=document.getElementById("th");function draw(){{var o=calc(+el.value);docu
             for q in {json.dumps(en),json.dumps(en,ensure_ascii=False)}:
                 t=t.replace(q,json.dumps(bg,ensure_ascii=False))
     t=re.sub(r'<title>.*?</title>','<title>%s</title>'%title,t,count=1)
+    t=navfix(t,lang)
     open('../../../bulgaria/'+FILES[(layer,lang)],'w',encoding='utf-8').write(t);print(FILES[(layer,lang)],len(t))
 for l in('general','runoff'):
     for g in('en','bg'): build(l,g)
