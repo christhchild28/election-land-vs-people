@@ -8,6 +8,7 @@ M={'landing':('Land vs people','Election cartograms that morph from real land ar
  'bulgaria':('Bulgaria: land vs people','April 2026 parliamentary election. Tap a province to resize it from land area to registered voters.','bulgaria/'),
  'new-zealand':('New Zealand: land vs people','2026 general election (preliminary). Tap an electorate to resize it from land area to population.','new-zealand/'),
  'new-zealand-maori':('New Zealand Māori electorates: land vs people','2026 election (preliminary). Tap one of the 7 Māori electorates to resize it from land area to population.','new-zealand/maori/'),
+ 'spain-what-if':('Spain 2026: what if only … had voted?','How each group would have voted in Spain’s 2026 election, region by region, and the change against 2023. Estimates, not official results.','spain/what-if/'),
  'trinidad-tobago':('Trinidad and Tobago: land vs people','2025 general election. Tap a seat to resize it from land area to population.','trinidad-tobago/')}
 f,k=sys.argv[1],sys.argv[2];t,d,p=M[k]
 h=open(f,encoding='utf-8').read()
