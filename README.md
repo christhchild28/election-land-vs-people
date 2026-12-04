@@ -8,7 +8,7 @@ Interactive election cartograms. Each page opens on a country's real map; tap a 
 |---|---|---|---|
 | [`usa/`](usa/) | 2024 presidential | electoral votes | 50 states + DC |
 | [`brazil/`](brazil/) | 2026 presidential runoff | ~250,000 registered voters | 27 states |
-| [`bulgaria/`](bulgaria/) | April 2026 parliamentary | ~100,000 registered voters | 28 provinces + abroad |
+| [`bulgaria/`](bulgaria/) | April 2026 parliamentary and November 2026 presidential runoff (English, Bulgarian) | 10,000 registered voters | 31 electoral districts |
 | [`new-zealand/`](new-zealand/) | 2026 general (preliminary, official 27 Nov) | population | 64 general + 7 Māori electorates ([`maori/`](new-zealand/maori/)) |
 | [`trinidad-tobago/`](trinidad-tobago/) | 2025 general | population | 41 constituencies |
 | [`spain/what-if/`](spain/what-if/) | 2026 general (provisional) | map of regions, 30 voter groups | 19 regions |
@@ -34,8 +34,8 @@ Full source notes are in each page's footnote. Summary:
 - State results are first-round/runoff totals by state as entered in `scripts/brazil/results.py`. Turnout change is missing for RO, TO, AL, PB, PI and SE.
 
 **Bulgaria**
-- Province-level results for the April 2026 election. There is no 2024 comparison, and final turnout by province was not obtainable, so turnout is shown against the domestic average (48.1%).
-- Plovdiv city and province share one shape; Sofia city's three districts share one. "Abroad" appears as two small hexes in the Population view.
+- 31 electoral districts for the April 19 parliamentary election and the November 1 presidential runoff, from the Central Election Commission.
+- Sofia's three districts and Plovdiv city are separated using polling-station locations, so those inner lines are approximate. Votes from abroad are not on the map.
 
 **Trinidad and Tobago**
 - Constituency results for 2025. Swing is missing for Tobago constituencies.

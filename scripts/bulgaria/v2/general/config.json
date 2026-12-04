@@ -1,0 +1,127 @@
+{
+ "state": {
+  "name": "Bulgaria",
+  "abbr": "BG",
+  "fips": "",
+  "people": "Bulgarians"
+ },
+ "geometry": {
+  "file": "../data/geometry.geojson"
+ },
+ "population": {
+  "format": "nz",
+  "file": "../data/population.csv"
+ },
+ "results": {
+  "file": "../data/results.csv"
+ },
+ "projection": {
+  "lon0": 25.4,
+  "lat0": 42.75
+ },
+ "hex": {
+  "unit": 10000,
+  "seed": 1,
+  "warp_grid": 0.008,
+  "warp_passes": 9
+ },
+ "lens": {
+  "start_county": "Sofia 23",
+  "spacing": 0.9,
+  "scale": "auto"
+ },
+ "template": "nz.template.html",
+ "kind_label": "Electoral district",
+ "units_label": "districts",
+ "id": "bg-2026-general",
+ "layer": "general",
+ "race": {
+  "office": "parliamentary election",
+  "date": "April 19, 2026"
+ },
+ "parties": [
+  {
+   "name": "Progressive Bulgaria",
+   "key": "pb",
+   "light": "#c8323c",
+   "dark": "#e0545c"
+  },
+  {
+   "name": "GERB–SDS",
+   "key": "gerb",
+   "light": "#2f6fb5",
+   "dark": "#4a8de0"
+  },
+  {
+   "name": "PP–DB",
+   "key": "ppdb",
+   "light": "#e0a010",
+   "dark": "#eeb52a"
+  },
+  {
+   "name": "DPS",
+   "key": "dps",
+   "light": "#7b4fa6",
+   "dark": "#9b72c9"
+  },
+  {
+   "name": "Vazrazhdane",
+   "key": "vaz",
+   "light": "#8a6a45",
+   "dark": "#b08a5f"
+  }
+ ],
+ "candidates": {
+  "a": {
+   "name": "Progressive Bulgaria",
+   "ramp": "red"
+  },
+  "b": {
+   "name": "GERB–SDS",
+   "ramp": "blue"
+  }
+ },
+ "text": {
+  "source": "SOURCE_PLACEHOLDER",
+  "vocab": {
+   "unit": "district",
+   "units": "districts",
+   "measure": "registered voters"
+  }
+ },
+ "charts": {
+  "votes": "../data/votes-general.csv",
+  "pickers": [
+   [
+    "Progressive Bulgaria",
+    "Progressive Bulgaria",
+    "PB"
+   ],
+   [
+    "GERB–SDS",
+    "GERB–SDS",
+    "GERB"
+   ],
+   [
+    "PP–DB",
+    "PP–DB",
+    "PP–DB"
+   ],
+   [
+    "DPS",
+    "DPS",
+    "DPS"
+   ],
+   [
+    "Vazrazhdane",
+    "Vazrazhdane",
+    "Vazr."
+   ],
+   [
+    "Other",
+    "Other",
+    "Other"
+   ]
+  ]
+ }
+}

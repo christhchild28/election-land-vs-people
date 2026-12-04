@@ -5,7 +5,7 @@ BASE='https://christhchild28.github.io/election-land-vs-people/'
 M={'landing':('Land vs people','Election cartograms that morph from real land area to share of voters: US, Brazil, Bulgaria, New Zealand, Trinidad and Tobago.',''),
  'usa':('United States: land vs people','2024 presidential election. Tap a state to resize it from land area to electoral votes.','usa/'),
  'brazil':('Brazil: land vs people','2026 presidential runoff. Tap a state to resize it from land area to registered voters.','brazil/'),
- 'bulgaria':('Bulgaria: land vs people','April 2026 parliamentary election. Tap a province to resize it from land area to registered voters.','bulgaria/'),
+ 'bulgaria':('Bulgaria: land vs people','April 2026 parliament and November 2026 presidential runoff in 31 districts, drawn by land and by registered voters.','bulgaria/'),
  'new-zealand':('New Zealand: land vs people','2026 general election (preliminary). Tap an electorate to resize it from land area to population.','new-zealand/'),
  'new-zealand-maori':('New Zealand Māori electorates: land vs people','2026 election (preliminary). Tap one of the 7 Māori electorates to resize it from land area to population.','new-zealand/maori/'),
  'spain-what-if':('Spain 2026: what if only … had voted?','How each group would have voted in Spain’s 2026 election, region by region, and the change against 2023. Estimates, not official results.','spain/what-if/'),

@@ -1,0 +1,94 @@
+{
+ "state": {
+  "name": "Bulgaria",
+  "abbr": "BG",
+  "fips": "",
+  "people": "Bulgarians"
+ },
+ "geometry": {
+  "file": "../data/geometry.geojson"
+ },
+ "population": {
+  "format": "nz",
+  "file": "../data/population.csv"
+ },
+ "results": {
+  "file": "../data/results.csv"
+ },
+ "projection": {
+  "lon0": 25.4,
+  "lat0": 42.75
+ },
+ "hex": {
+  "unit": 10000,
+  "seed": 1,
+  "warp_grid": 0.008,
+  "warp_passes": 9
+ },
+ "lens": {
+  "start_county": "Sofia 23",
+  "spacing": 0.9,
+  "scale": "auto"
+ },
+ "template": "nz.template.html",
+ "kind_label": "Electoral district",
+ "units_label": "districts",
+ "id": "bg-2026-runoff",
+ "layer": "runoff",
+ "race": {
+  "office": "presidential runoff",
+  "date": "November 1, 2026"
+ },
+ "parties": [
+  {
+   "name": "Yotova",
+   "key": "yot",
+   "light": "#c8323c",
+   "dark": "#e0545c"
+  },
+  {
+   "name": "Gurov",
+   "key": "gur",
+   "light": "#2f6fb5",
+   "dark": "#4a8de0"
+  }
+ ],
+ "candidates": {
+  "a": {
+   "name": "Yotova",
+   "ramp": "red"
+  },
+  "b": {
+   "name": "Gurov",
+   "ramp": "blue"
+  }
+ },
+ "text": {
+  "source": "SOURCE_PLACEHOLDER",
+  "vocab": {
+   "unit": "district",
+   "units": "districts",
+   "measure": "registered voters"
+  }
+ },
+ "charts": {
+  "votes": "../data/votes-runoff.csv",
+  "pickers": [
+   [
+    "Yotova",
+    "Yotova",
+    "Yotova"
+   ],
+   [
+    "Gurov",
+    "Gurov",
+    "Gurov"
+   ],
+   [
+    "None",
+    "None",
+    "None of them"
+   ]
+  ]
+ }
+}
