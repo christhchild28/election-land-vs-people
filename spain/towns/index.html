@@ -130,8 +130,8 @@ function transform(){const b=boxNow(),base=Math.min(W/(b[2]-b[0]),H/(b[3]-b[1]))
 const CITIES=G.ids.map((id,n)=>[n,id]).filter(([n,id])=>TW[id]).sort((a,b)=>TW[b[1]][1]-TW[a[1]][1]).slice(0,150);
 function draw(){transform();ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);ctx.save();ctx.translate(ox,oy);ctx.scale(k,k);
  for(const [c,p] of fills){ctx.fillStyle=c;ctx.fill(p,'evenodd')}
- ctx.lineJoin='round';ctx.lineCap='round';ctx.strokeStyle='rgba(10,10,12,.75)';ctx.lineWidth=Math.min(.6+z*.08,1.4)/k;ctx.stroke(edges);
- if(lv!=='town'){const r=arcPath(REGB);ctx.strokeStyle='rgba(10,10,12,.95)';ctx.lineWidth=1.8/k;ctx.stroke(r)}
+ ctx.lineJoin='round';ctx.lineCap='round';ctx.strokeStyle='rgba(255,255,255,.45)';ctx.lineWidth=Math.min(.35+z*.08,1.2)/k;ctx.stroke(edges);
+ if(lv!=='town'){const r=arcPath(REGB);ctx.strokeStyle='#fff';ctx.lineWidth=1.8/k;ctx.stroke(r)}
  if(lv!=='town'&&gk!=null){const p=arcPath(borders(lv,gk));ctx.strokeStyle='#111';ctx.lineWidth=5.5/k;ctx.stroke(p);ctx.strokeStyle='#ffd000';ctx.lineWidth=3/k;ctx.stroke(p)}
  if(sel!=null){const p=new Path2D();for(const r of RINGS[sel]){r.forEach((q,j)=>j?p.lineTo(X(q),Y(q)):p.moveTo(X(q),Y(q)));p.closePath()}ctx.strokeStyle='#111';ctx.lineWidth=5/k;ctx.stroke(p);ctx.strokeStyle='#ffd000';ctx.lineWidth=2.5/k;ctx.stroke(p)}
  ctx.restore();
