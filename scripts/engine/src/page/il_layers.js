@@ -10,27 +10,52 @@
   function ilBin(t) { return t < 60 ? 0 : t < 70 ? 1 : t < 80 ? 2 : 3; }
   var IL_BL = ['Under 60%', '60\u201370%', '70\u201380%', '80% or more'];
   function ilSteps() { var st = ilTurnoutStops(); return '<div class="steps">' + IL_BL.map(function (l, i) { return '<span><i style="background:' + css(ilRamp(st, i / 3)) + '"></i>' + l + '</span>'; }).join('') + '</div>'; }
+  function ilBlocCols() { return ilDark() ? { nb: [240, 130, 70], op: [110, 160, 235], ar: [80, 200, 140] } : { nb: [194, 65, 12], op: [59, 111, 182], ar: [47, 158, 107] }; }
+  function ilMix(nb, ar) { var k = ilBlocCols(), op = Math.max(0, 100 - nb - ar), t = nb + ar + op || 1; return [0, 1, 2].map(function (i) { return (nb * k.nb[i] + ar * k.ar[i] + op * k.op[i]) / t; }); }
+  function ilTri() {
+    var w = 96, h = 83, cv = document.getElementById('ilTri'); if (!cv) return; cv.width = w * 2; cv.height = h * 2; var cx = cv.getContext('2d'), im = cx.createImageData(w * 2, h * 2), k = ilBlocCols(), px, py;
+    for (py = 0; py < h * 2; py++) for (px = 0; px < w * 2; px++) {   // barycentric: top = Netanyahu bloc, bottom-left = opposition, bottom-right = Arab parties
+      var y = py / (h * 2), x = px / (w * 2), nb = 1 - y, i = (py * w * 2 + px) * 4, ar = x - .5 + .5 * y; var op = 1 - nb - ar; var ok = nb >= 0 && ar >= -.002 && op >= -.002 && nb <= 1;
+      if (!ok) { im.data[i + 3] = 0; continue; }
+      for (var q = 0; q < 3; q++) im.data[i + q] = nb * k.nb[q] + Math.max(0, ar) * k.ar[q] + Math.max(0, op) * k.op[q]; im.data[i + 3] = 255;
+    }
+    cx.putImageData(im, 0, 0);
+    var n = LY.national, X = (n.ar26 / 100 + .5 - .5 * (1 - n.nb26 / 100)) * w * 2, Y = (1 - n.nb26 / 100) * h * 2;
+    cx.beginPath(); cx.arc(X, Y, 7, 0, 6.2832); cx.fillStyle = '#fff'; cx.fill(); cx.lineWidth = 3; cx.strokeStyle = '#111'; cx.stroke();
+  }
   function ilFill(c) {
     var d = LY && LY.units[c.name]; if (!d) return [150, 150, 150];
+    if (ilMode === 'blocs') return ilMix(d.nb26, d.ar26);
     if (ilMode === 'turnout') return ilRamp(ilTurnoutStops(), ilBin(d.t) / 3);
     if (d.s == null) return [150, 150, 150];
     return ilRamp(ilSwingStops(), (Math.max(-IL.sMax, Math.min(IL.sMax, d.s - ilSc())) + IL.sMax) / (2 * IL.sMax));
   }
   function ilGrad(st, k) { var o = [], q; for (q = 0; q <= k; q++) o.push(css(ilRamp(st, q / k)) + ' ' + Math.round(100 * q / k) + '%'); return 'linear-gradient(90deg,' + o.join(',') + ')'; }
   function ilLegend() {
-    var kl = document.getElementById('keyline'), lg = document.getElementById('legwin'); if (!lg) return;
-    var ex = document.getElementById('layleg');
-    if (!ex) { ex = document.createElement('div'); ex.id = 'layleg'; ex.className = 'legend'; lg.parentNode.insertBefore(ex, lg.nextSibling); }
-    var on = ilMode !== 'winner'; lg.hidden = on; ex.hidden = !on; if (kl) kl.style.display = on ? 'none' : '';
+    var kl = document.getElementById('keyline'), lg = document.getElementById('legwin'), mw = document.querySelector('.mapwrap'); if (!lg || !mw) return;
+    var ex = document.getElementById('layleg'), nt = document.getElementById('laynote');
+    if (!ex) { ex = document.createElement('div'); ex.id = 'layleg'; ex.className = 'layinset'; ex.setAttribute('aria-live', 'polite'); mw.appendChild(ex); }   // inset in the empty upper-left of the map
+    if (!nt) { nt = document.createElement('div'); nt.id = 'laynote'; nt.className = 'laynote'; lg.parentNode.insertBefore(nt, lg.nextSibling); }
+    var on = ilMode !== 'winner'; lg.hidden = on; ex.hidden = !on; nt.hidden = !on; if (kl) kl.style.display = on ? 'none' : '';
     if (!on) return;
-    var nat = LY.national;
-    if (ilMode === 'turnout') ex.innerHTML = '<h2>Turnout</h2>' + ilSteps() + '<p class="sw-note">Share of registered voters who cast a ballot, by municipality. National turnout was ' + nat.turnout.toFixed(1) + '% (double-envelope voters included). The lowest-turnout places are mostly Arab municipalities and a few sparse councils.</p>';
-    else ex.innerHTML = '<h2>Swing vs 2022: Netanyahu bloc</h2><div class="ramp" style="background:' + ilGrad(ilSwingStops(), 8) + '"></div><div class="ticks"><span>' + IL.sMax + ' pts worse than nationally</span><span>National change</span><span>' + IL.sMax + ' pts better</span></div><p class="sw-note">Each municipality is coloured by how its change in the bloc\u2019s share of valid votes since 2022 compares with the national change of \u2212' + Math.abs(ilSc()).toFixed(1) + ' points (from ' + nat.nb22.toFixed(1) + '% to ' + nat.nb26.toFixed(1) + '%). Orange: the bloc did better than nationally. Purple: worse. Bloc: Likud, Shas, UTJ, Religious Zionism and Otzma Yehudit (Otzma ran inside the 2022 Religious Zionism list). Grey: no usable 2022 result. Party lists changed a lot, so read this as a bloc trend, not party loyalty.</p>';
+    var nat = LY.national, note = function (h, t) { nt.innerHTML = '<h2>' + h + '</h2><p class="sw-note">' + t + '</p>'; };
+    if (ilMode === 'turnout') {
+      ex.innerHTML = '<h2>Turnout</h2>' + ilSteps();
+      note('About the turnout layer', 'Share of registered voters who cast a ballot, by municipality. National turnout was ' + nat.turnout.toFixed(1) + '% (double-envelope voters included). The lowest-turnout places are mostly Arab municipalities and a few sparse councils.');
+    } else if (ilMode === 'blocs') {
+      var k = ilBlocCols(), dot = function (c) { return '<i style="background:rgb(' + c.map(Math.round).join(',') + ')"></i>'; };
+      ex.innerHTML = '<h2>Blocs</h2><canvas id="ilTri" aria-hidden="true"></canvas><ul class="trikey"><li>' + dot(k.nb) + 'Netanyahu bloc</li><li>' + dot(k.op) + 'Opposition</li><li>' + dot(k.ar) + 'Arab parties</li></ul><div class="trinat">Dot = nation<br>' + Math.round(nat.nb26) + ' / ' + Math.round(100 - nat.nb26 - nat.ar26) + ' / ' + Math.round(nat.ar26) + '%</div>';
+      ilTri();
+      note('About the blocs layer', 'Each municipality is coloured by the mix of its valid votes. Orange: Likud, Shas, UTJ, Religious Zionism and Otzma Yehudit. Blue: every other party, including Yashar!, Be’Yahad, the Democrats and Yisrael Beiteinu. Green: Joint List and Ra’am. A purple or brown tone means a mixed vote. This is not a left-right scale: Israeli politics divides mainly for and against Netanyahu, and the opposition spans centre-right to left.');
+    } else {
+      ex.innerHTML = '<h2>Swing vs 2022</h2><div class="ramp" style="background:' + ilGrad(ilSwingStops(), 8) + '"></div><div class="ticks"><span>Worse than nationally</span><span>Better</span></div><div class="trinat">Netanyahu bloc, compared with the national −' + Math.abs(ilSc()).toFixed(1) + ' pts</div>';
+      note('About the swing layer', 'Each municipality is coloured by how its change in the bloc’s share of valid votes since 2022 compares with the national change of −' + Math.abs(ilSc()).toFixed(1) + ' points (from ' + nat.nb22.toFixed(1) + '% to ' + nat.nb26.toFixed(1) + '%). The scale runs 10 points either side. Orange: the bloc did better than nationally. Purple: worse. Bloc: Likud, Shas, UTJ, Religious Zionism and Otzma Yehudit (Otzma ran inside the 2022 Religious Zionism list). Grey: no usable 2022 result. Party lists changed a lot, so read this as a bloc trend, not party loyalty.');
+    }
   }
   function ilCardExtra(c) {
     var d = LY && LY.units[c.name]; if (!d) return '';
     var sg = function (v) { return (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1); };
-    return '<span>Turnout <b>' + d.t.toFixed(1) + '%</b></span><span>Netanyahu bloc <b>' + d.nb26.toFixed(1) + '%</b>' + (d.s == null ? '' : ' (2022: ' + d.nb22.toFixed(1) + '%, ' + sg(d.s) + ' pts)') + '</span>';
+    return '<span>Turnout <b>' + d.t.toFixed(1) + '%</b></span><span>Netanyahu bloc <b>' + d.nb26.toFixed(1) + '%</b>' + (d.s == null ? '' : ' (2022: ' + d.nb22.toFixed(1) + '%, ' + sg(d.s) + ' pts)') + '</span<span>Rest of opposition <b>' + Math.max(0, 100 - d.nb26 - d.ar26).toFixed(1) + '%</b></span><span>Arab parties <b>' + d.ar26.toFixed(1) + '%</b></span>';
   }
   if (LY) {
     var ilBox = document.getElementById('colorby');
