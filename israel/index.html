@@ -64,7 +64,7 @@ h1 { font-family: var(--f-display); font-weight: 800; font-size: clamp(26px, 6.2
 @media (min-width: 880px) { .grid { grid-template-columns: minmax(0, 1.45fr) minmax(300px, 1fr); gap: 36px; align-items: start; } .side { position: sticky; top: 16px; } }
 
 .mapwrap { position: relative; width: 100%; max-width: 640px; }
-svg.map { display: block; width: 100%; height: auto; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+svg.map { display: block; width: auto; max-width: 100%; height: auto; max-height: calc(100svh - 130px); margin: 0 auto; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 .cp { stroke: #fff; stroke-width: .6px; vector-effect: non-scaling-stroke; stroke-linejoin: round; cursor: pointer; }
 .hxl { fill: none; stroke-width: .9px; vector-effect: non-scaling-stroke; stroke-linejoin: round; pointer-events: none; }
 .sf { stroke: none; pointer-events: none; }
