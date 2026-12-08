@@ -1,0 +1,298 @@
+{
+ "id": "il-2026-knesset",
+ "layer": "municipal",
+ "state": {
+  "name": "Israel",
+  "abbr": "IL",
+  "fips": "",
+  "people": "Israelis"
+ },
+ "race": {
+  "office": "Knesset election",
+  "date": "Oct 27, 2026"
+ },
+ "candidates": {
+  "a": {
+   "name": "Yashar!",
+   "full": "Yashar!",
+   "ramp": "blue"
+  },
+  "b": {
+   "name": "Likud",
+   "full": "Likud",
+   "ramp": "blue"
+  }
+ },
+ "parties": [
+  {
+   "name": "Likud",
+   "key": "likud",
+   "light": "#1F4FA3",
+   "dark": "#4F86E8"
+  },
+  {
+   "name": "Religious Zionism-Zehut",
+   "key": "rz",
+   "light": "#E8730C",
+   "dark": "#E8862E"
+  },
+  {
+   "name": "Joint List",
+   "key": "jl",
+   "light": "#2E8B57",
+   "dark": "#3DAF6C"
+  },
+  {
+   "name": "Otzma Yehudit",
+   "key": "oy",
+   "light": "#B3122E",
+   "dark": "#E5566E"
+  },
+  {
+   "name": "Yashar!",
+   "key": "yashar",
+   "light": "#12A0A8",
+   "dark": "#22B3BC"
+  },
+  {
+   "name": "UTJ",
+   "key": "utj",
+   "light": "#9B3FA0",
+   "dark": "#B86CC4"
+  },
+  {
+   "name": "Ra'am",
+   "key": "raam",
+   "light": "#A3B018",
+   "dark": "#A9B82C"
+  },
+  {
+   "name": "Shas",
+   "key": "shas",
+   "light": "#A8561A",
+   "dark": "#C97A3F"
+  },
+  {
+   "name": "Yisrael Beiteinu",
+   "key": "yb",
+   "light": "#4DA3E6",
+   "dark": "#5AAEE8"
+  },
+  {
+   "name": "Other",
+   "key": "oth",
+   "light": "#7A7A7A",
+   "dark": "#9A9A9A"
+  }
+ ],
+ "geometry": {
+  "file": "../data/geometry-units.geojson"
+ },
+ "population": {
+  "format": "nz",
+  "file": "../data/population.csv"
+ },
+ "results": {
+  "file": "../data/results.csv"
+ },
+ "projection": {
+  "lon0": 35.0,
+  "lat0": 31.5
+ },
+ "hex": {
+  "unit": 20000,
+  "seed": 1,
+  "warp_grid": 0.012,
+  "warp_passes": 12,
+  "warp_budget": 240,
+  "warp_clip_lo": 0.4,
+  "warp_rho_min": 0.03,
+  "warp_rp_min": 0.05,
+  "warp_clip_hi": 2.5
+ },
+ "lens": {
+  "state_buffer": 0.01,
+  "start_county": "Tel Aviv-Yafo",
+  "spacing": 0.9,
+  "scale": "auto",
+  "landmasses": true,
+  "landmass_min": 0.0005
+ },
+ "text": {
+  "source": "Results: Central Elections Committee final results by locality (certified 4 Nov 2026), via the public audit repository liliane-zukerman/israel-election-audit-2026; double-envelope votes (450,074) and 7 localities without coordinates (8,560 votes) are not on the map. Boundaries: municipal polygons (idoivri/israel-municipalities-polygons, 2016), clipped to Natural Earth land; West Bank settlement tiles and unincorporated Bedouin localities are approximate. Registered voters: Central Elections Committee.",
+  "dek_note": "Each tile is a municipality (city, local or regional council). Israel elects its Knesset from one national list, so tiles do not elect seats.",
+  "vocab": {
+   "unit": "municipality",
+   "units": "municipalities",
+   "measure": "voters"
+  }
+ },
+ "template": "il.template.html",
+ "kind_label": "Municipality",
+ "units_label": "municipalities",
+ "analytics": {},
+ "charts": {
+  "votes": "../data/unit-votes.csv",
+  "pickers": [
+   [
+    "Likud",
+    "Likud",
+    "Likud"
+   ],
+   [
+    "Yashar!",
+    "Yashar!",
+    "Yashar"
+   ],
+   [
+    "Beyachad",
+    "Beyachad",
+    "Be'Yahad"
+   ],
+   [
+    "Joint List",
+    "Joint List",
+    "Joint List"
+   ],
+   [
+    "Democrats",
+    "Democrats",
+    "Democrats"
+   ],
+   [
+    "Ra'am",
+    "Ra'am",
+    "Ra'am"
+   ],
+   [
+    "Yisrael Beiteinu",
+    "Yisrael Beiteinu",
+    "Y. Beiteinu"
+   ],
+   [
+    "Otzma Yehudit",
+    "Otzma Yehudit",
+    "Otzma"
+   ],
+   [
+    "UTJ",
+    "UTJ",
+    "UTJ"
+   ],
+   [
+    "Shas",
+    "Shas",
+    "Shas"
+   ],
+   [
+    "Religious Zionism-Zehut",
+    "Religious Zionism-Zehut",
+    "RZ-Zehut"
+   ]
+  ]
+ },
+ "seats": [
+  {
+   "name": "Joint List",
+   "seats": 11,
+   "bloc": "Arab parties",
+   "party": "Joint List",
+   "votes": 500755,
+   "pct": 8.8,
+   "pick": "Joint List"
+  },
+  {
+   "name": "Ra'am",
+   "seats": 8,
+   "bloc": "Arab parties",
+   "party": "Ra'am",
+   "votes": 337720,
+   "pct": 5.93,
+   "pick": "Ra'am"
+  },
+  {
+   "name": "Democrats",
+   "seats": 8,
+   "bloc": "Opposition (Yashar-led)",
+   "color": "#D45087",
+   "votes": 366278,
+   "pct": 6.44,
+   "pick": "Democrats"
+  },
+  {
+   "name": "Be'Yahad",
+   "seats": 12,
+   "bloc": "Opposition (Yashar-led)",
+   "color": "#7DB46C",
+   "votes": 532018,
+   "pct": 9.35,
+   "pick": "Be'Yahad"
+  },
+  {
+   "name": "Yashar!",
+   "seats": 21,
+   "bloc": "Opposition (Yashar-led)",
+   "party": "Yashar!",
+   "votes": 913629,
+   "pct": 16.05,
+   "pick": "Yashar"
+  },
+  {
+   "name": "Yisrael Beiteinu",
+   "seats": 7,
+   "bloc": "Opposition (Yashar-led)",
+   "party": "Yisrael Beiteinu",
+   "votes": 337450,
+   "pct": 5.93,
+   "pick": "Y. Beiteinu"
+  },
+  {
+   "name": "Likud",
+   "seats": 27,
+   "bloc": "Netanyahu bloc",
+   "party": "Likud",
+   "votes": 1167591,
+   "pct": 20.51,
+   "pick": "Likud"
+  },
+  {
+   "name": "UTJ",
+   "seats": 7,
+   "bloc": "Netanyahu bloc",
+   "party": "UTJ",
+   "votes": 312632,
+   "pct": 5.49,
+   "pick": "UTJ"
+  },
+  {
+   "name": "Shas",
+   "seats": 6,
+   "bloc": "Netanyahu bloc",
+   "party": "Shas",
+   "votes": 299533,
+   "pct": 5.26,
+   "pick": "Shas"
+  },
+  {
+   "name": "Religious Zionism-Zehut",
+   "seats": 6,
+   "bloc": "Netanyahu bloc",
+   "party": "Religious Zionism-Zehut",
+   "votes": 290549,
+   "pct": 5.11,
+   "pick": "RZ-Zehut"
+  },
+  {
+   "name": "Otzma Yehudit",
+   "seats": 7,
+   "bloc": "Netanyahu bloc",
+   "party": "Otzma Yehudit",
+   "votes": 326793,
+   "pct": 5.74,
+   "pick": "Otzma"
+  }
+ ],
+ "layers": {
+  "file": "../data/unit-layers.json"
+ }
+}

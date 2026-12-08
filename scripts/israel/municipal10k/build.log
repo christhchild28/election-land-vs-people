@@ -1,0 +1,60 @@
+22:44:26 
+22:44:26 === join ===
+22:44:26 269 electorates joined (municipal layer); population total 7321311
+22:44:26 seats by party: {"Ra'am": 33, 'Joint List': 49, 'Likud': 75, 'Yashar!': 75, 'UTJ': 8, 'Religious Zionism-Zehut': 15, 'Yisrael Beiteinu': 7, 'Shas': 5, 'Otzma Yehudit': 1, 'Other': 1}
+22:44:26 --- join done in 0s
+22:44:26 
+22:44:26 === warpack ===
+22:44:27 state landmasses kept 1 of 1
+22:44:28 dense vertices 10946
+22:44:33   area pass 0: max error 778.3%, mean 54.4%, hex area 0.00278, 5s
+22:44:38   area pass 1: max error 849.5%, mean 45.6%, hex area 0.00321, 5s
+22:44:43   area pass 2: max error 861.5%, mean 42.6%, hex area 0.00369, 5s
+22:44:49   area pass 3: max error 869.7%, mean 41.1%, hex area 0.00419, 6s
+22:44:55   area pass 4: max error 873.1%, mean 40.3%, hex area 0.00473, 6s
+22:45:02   area pass 5: max error 875.0%, mean 39.9%, hex area 0.00531, 7s
+22:45:09   area pass 6: max error 876.3%, mean 39.5%, hex area 0.00593, 7s
+22:45:17   area pass 7: max error 877.5%, mean 39.2%, hex area 0.00658, 8s
+22:45:26   area pass 8: max error 878.5%, mean 39.0%, hex area 0.00726, 9s
+22:45:35   area pass 9: max error 878.9%, mean 38.8%, hex area 0.00798, 10s
+22:45:45   area pass 10: max error 878.6%, mean 38.5%, hex area 0.00873, 10s
+22:45:55   area pass 11: max error 878.3%, mean 38.3%, hex area 0.00949, 10s
+22:45:55 flow done 87s
+22:45:55 lattice offset score (hexes in wrong county) 276
+22:45:55 candidate hexes 1019 needed 790
+22:45:56 assignment done 88s, total cost 2578.2
+22:45:56 disconnected counties after repair: []
+22:45:56 polish: 209 swaps in 5 passes
+22:45:56 border pairs kept: 264 of 464 (56.9%), 339 spurious
+22:45:57 outline IoU hexes vs warped state: 0.796; runtime 88s
+22:45:57 wrote warp-layout.json
+22:45:57 --- warpack done in 91s
+22:45:57 
+22:45:57 === warprings ===
+22:45:57 state landmasses kept 1 of 1
+22:46:18 rings 269 bad [("Be'er Sheva", 'holes', 1), ('Holon', 'holes', 1), ('Yerushalayim (Jerusalem)', 'holes', 1)]
+22:46:18 wrote warp-rings.json 2264046
+22:46:18 --- warprings done in 21s
+22:46:18 
+22:46:18 === lens ===
+22:46:18 state landmasses kept 1 of 1
+22:46:19 lens scale 0.836 grid 3 6 centers 8 radius 0.669
+22:46:19  centre 0 / 8 0 s
+22:46:20 local fields done 1 s; min det 0.011
+22:46:20 global det min/max 1.0 1.0 max|U| 0.0
+22:46:20 IoU warped state vs original (Whole map) 0.998
+22:46:20 wrote lens-fields.json 0.02 MB
+22:46:20 --- lens done in 2s
+22:46:20 
+22:46:20 === warppage ===
+22:46:20 /home/claude/election-land-vs-people/scripts/engine/src/page/build_warp_page.py:62: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+22:46:20   meta['km2'] = {f['properties']['name']: round(transform(_sin, shape(f['geometry'])).area, 1) for f in _gj['features']}
+22:46:20 wrote index.html 1.23 MB; card: tap ; lens starts at Tel Aviv - Yafo
+22:46:20 --- warppage done in 0s
+22:46:20 
+22:46:20 === warpverify ===
+22:46:20 hexes 790, counties 269, border retention 264/464 (56.9%)
+22:46:20 PASS
+22:46:20 --- warpverify done in 0s
+22:46:20 
+22:46:20 built in 114s -> /home/claude/election-land-vs-people/scripts/israel/municipal10k/index.html

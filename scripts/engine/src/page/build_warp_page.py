@@ -43,6 +43,8 @@ if _parties:
     meta['parties'] = [dict(name=q['name']) for q in _parties]
     meta['layer'] = cfg.c['layer']; meta['unitsLabel'] = cfg.c.get('units_label', 'electorates'); meta['kindLabel'] = cfg.c.get('kind_label', 'Electorate'); meta['dekNote'] = cfg.c.get('text', {}).get('dek_note', '')
     _rf = cfg.c['results']['file']; meta['cand'] = {r['electorate']: r['candidate'] for r in _csv.DictReader(open(cfg.inp(_rf), encoding='utf-8')) if r['kind'] == cfg.c['layer']}
+if _parties and cfg.c.get('seats'): meta['seats'] = cfg.c['seats']   # optional hemicycle: [{name, seats, bloc, party|color}]
+if _parties and cfg.c.get('layers'): meta['layers'] = json.load(open(cfg.inp(cfg.c['layers']['file']), encoding='utf-8'))   # optional colour-by layers (turnout, swing)
 _ch = cfg.c.get('charts')
 if _parties and _ch:
     # votes + true land areas (km2, equal-area sinusoidal on the clipped geometry) for the density-vs-vote and grow/shrink charts
