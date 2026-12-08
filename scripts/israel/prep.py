@@ -200,16 +200,17 @@ with open(f'{OUT}/unit-votes.csv', 'w', newline='', encoding='utf-8') as f:
     for u in UNITS: w.writerow([u['name_en'], u['valid']] + [u['votes'].get(l, 0) for _, l in CH])
 
 # ---- layer inputs: turnout and bloc swing per unit (Netanyahu bloc = Likud, Shas, UTJ, Religious Zionism, plus Otzma in 2026; Otzma ran inside the 2022 Religious Zionism list, so the blocs are comparable)
-NB26 = ['מחל', 'ב', 'ג', 'שס', 'ט']; NB22 = ['מחל', 'ט', 'שס', 'ג']
+AR26 = ['ודם', 'עם']; NB26 = ['מחל', 'ב', 'ג', 'שס', 'ט']; NB22 = ['מחל', 'ט', 'שס', 'ג']
 LAY = {}
 for u in UNITS:
     nb26 = 100 * sum(u['votes'].get(l, 0) for l in NB26) / u['valid']
     nb22 = (100 * sum(u['v22'].get(l, 0) for l in NB22) / u['valid22']) if u['valid22'] >= 50 else None
-    LAY[u['name_en']] = dict(t=round(100 * u['ballots'] / u['reg'], 2), nb26=round(nb26, 2), nb22=None if nb22 is None else round(nb22, 2), s=None if nb22 is None else round(nb26 - nb22, 2), v22=u['valid22'])
+    ar26 = 100 * sum(u['votes'].get(l, 0) for l in AR26) / u['valid']
+    LAY[u['name_en']] = dict(t=round(100 * u['ballots'] / u['reg'], 2), nb26=round(nb26, 2), ar26=round(ar26, 2), nb22=None if nb22 is None else round(nb22, 2), s=None if nb22 is None else round(nb26 - nb22, 2), v22=u['valid22'])
 tv26 = sum(x['valid'] for x in L26 + env); tv22 = sum(c['validVotes'] for c in r22)
 nat26 = 100 * sum(nat[l] for l in NB26) / tv26; nat22 = 100 * sum(sum(c['parties'].get(l, 0) for c in r22) for l in NB22) / tv22
 turn26 = 100 * sum(x['ballots'] for x in L26 + env) / sum(x['reg'] for x in L26 + env)
 print('national Netanyahu-bloc share 2026 %.2f%% 2022 %.2f%%; turnout %.2f%%' % (nat26, nat22, turn26))
 nos22 = [n for n, v in LAY.items() if v['s'] is None]
 print('units without usable 2022 data:', len(nos22))
-json.dump(dict(units=LAY, national=dict(nb26=round(nat26, 2), nb22=round(nat22, 2), turnout=round(turn26, 2))), open(f'{OUT}/unit-layers.json', 'w', encoding='utf-8'), ensure_ascii=False)
+json.dump(dict(units=LAY, national=dict(ar26=round(100 * sum(nat[l] for l in AR26) / tv26, 2), nb26=round(nat26, 2), nb22=round(nat22, 2), turnout=round(turn26, 2))), open(f'{OUT}/unit-layers.json', 'w', encoding='utf-8'), ensure_ascii=False)
