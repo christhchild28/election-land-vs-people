@@ -1,14 +1,15 @@
 """Insert social-preview (Open Graph / Twitter) tags after the <title>. Idempotent.
-usage: python3 og_inject.py <html file> <key>   (key: landing|usa|brazil|bulgaria|new-zealand|new-zealand-maori|trinidad-tobago)"""
+usage: python3 og_inject.py <html file> <key>   (key: landing|usa|brazil|bulgaria|israel|new-zealand|new-zealand-maori|trinidad-tobago)"""
 import re,sys
 BASE='https://christhchild28.github.io/election-land-vs-people/'
-M={'landing':('Land vs people','Election cartograms that morph from real land area to share of voters: US, Brazil, Bulgaria, New Zealand, Trinidad and Tobago.',''),
+M={'landing':('Land vs people','Election cartograms that morph from real land area to share of voters: US, Brazil, Bulgaria, Israel, New Zealand, Trinidad and Tobago.',''),
  'usa':('United States: land vs people','2024 presidential election. Tap a state to resize it from land area to electoral votes.','usa/'),
  'brazil':('Brazil: land vs people','2026 presidential runoff. Tap a state to resize it from land area to registered voters.','brazil/'),
  'bulgaria':('Bulgaria: land vs people','April 2026 parliament and November 2026 presidential runoff in 31 districts, drawn by land and by registered voters.','bulgaria/'),
  'new-zealand':('New Zealand: land vs people','2026 general election (preliminary). Tap an electorate to resize it from land area to population.','new-zealand/'),
  'new-zealand-maori':('New Zealand Māori electorates: land vs people','2026 election (preliminary). Tap one of the 7 Māori electorates to resize it from land area to population.','new-zealand/maori/'),
  'spain-what-if':('Spain 2026: what if only … had voted?','How each group would have voted in Spain’s 2026 election, region by region, and the change against 2023. Estimates, not official results.','spain/what-if/'),
+ 'israel':('Israel: land vs people','2026 Knesset election in 269 municipalities. Tap one to resize it from land area to registered voters.','israel/'),
  'trinidad-tobago':('Trinidad and Tobago: land vs people','2025 general election by land, registered electors and ballots cast.','trinidad-tobago/')}
 f,k=sys.argv[1],sys.argv[2];t,d,p=M[k]
 h=open(f,encoding='utf-8').read()

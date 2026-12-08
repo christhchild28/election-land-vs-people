@@ -10,6 +10,7 @@ Interactive election cartograms. Each page opens on a country's real map; tap a 
 | [`brazil/`](brazil/) | 2026 presidential runoff | ~250,000 registered voters | 27 states |
 | [`bulgaria/`](bulgaria/) | April 2026 parliamentary and November 2026 presidential runoff (English, Bulgarian) | 10,000 registered voters | 31 electoral districts |
 | [`new-zealand/`](new-zealand/) | 2026 general (preliminary, official 27 Nov) | population | 64 general + 7 Māori electorates ([`maori/`](new-zealand/maori/)) |
+| [`israel/`](israel/) | 2026 Knesset (official) | registered voters, 20,000 per hexagon | 269 municipalities; double-envelope votes excluded; West Bank and Negev tiles approximate |
 | [`trinidad-tobago/`](trinidad-tobago/) | 2025 general | registered electors, or ballots cast | 41 constituencies |
 | [`spain/what-if/`](spain/what-if/) | 2026 general (provisional) | map of regions, 30 voter groups | 19 regions |
 
@@ -48,7 +49,7 @@ Full source notes are in each page's footnote. Summary:
 
 ```
 index.html            landing page
-usa/ brazil/ bulgaria/ new-zealand/ trinidad-tobago/   the pages (index.html each)
+usa/ brazil/ bulgaria/ israel/ new-zealand/ trinidad-tobago/   the pages (index.html each)
 assets/thumbs/        landing-page thumbnails
 scripts/              reference build pipelines and data
 ```
