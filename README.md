@@ -54,6 +54,8 @@ assets/thumbs/        landing-page thumbnails
 scripts/              reference build pipelines and data
 ```
 
+**Navigation.** Every page carries a top bar (all elections, previous and next election, links between that country's own pages) and a matching bottom bar. They are added by `python3 scripts/gallery_nav.py`, run from the repo root. The script is safe to run again and must be run after any page is rebuilt or a new page is added; the order of the gallery and the Bulgarian and Spanish labels (drafts, not yet checked by native speakers) are at the top of the script.
+
 `scripts/` holds the Python pipelines (projection, hexagon packing by annealing, piece generation, template patching and assembly) and intermediate data. They are reference material, not turnkey: several scripts contain absolute paths from the original scratch workspace and need adjusting to run.
 
 ## Licence

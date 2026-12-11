@@ -234,9 +234,30 @@ td.m { font-family: var(--f-mono); }
 .layernav a[aria-current="page"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 </style>
 
-<div class="wrap">
+<!--gnav-top--><style>.gnav{box-sizing:border-box;max-width:1100px;margin:0 auto;padding:6px max(16px,env(safe-area-inset-right,0px)) 6px max(16px,env(safe-area-inset-left,0px));font:600 13px/1.25 system-ui,-apple-system,'Segoe UI',sans-serif;color:inherit;letter-spacing:0;text-transform:none}
+.gnav *{box-sizing:border-box}
+.gnav a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.gnav a:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:8px}
+.gnav-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.gnav-all{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 4px 0 0;margin-right:auto}
+.gnav-all:hover,.gnav-pg a:hover{text-decoration:underline;text-underline-offset:3px}
+.gnav-step{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid rgba(128,128,128,.4);border-radius:50%;font-size:20px;line-height:1}
+.gnav-step:hover{background:rgba(128,128,128,.14)}
+.gnav-pg{display:flex;flex-wrap:wrap;gap:6px;padding:0 0 6px}
+.gnav-pg a{display:inline-flex;align-items:center;min-height:36px;padding:0 13px;border:1px solid rgba(128,128,128,.4);border-radius:99px;font-weight:500}
+.gnav-pg a[aria-current=page]{border:2px solid currentColor;font-weight:700}
+.gnav-bot{padding-top:18px;padding-bottom:max(28px,env(safe-area-inset-bottom,0px));border-top:1px solid rgba(128,128,128,.3);margin-top:24px}
+.gnav-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gnav-card{display:grid;gap:3px;align-content:center;min-height:68px;padding:10px 14px;border:1px solid rgba(128,128,128,.4);border-radius:14px}
+.gnav-card:hover{background:rgba(128,128,128,.12)}
+.gnav-card small{font-size:11px;font-weight:500;line-height:1.2;opacity:.7;letter-spacing:.06em;text-transform:uppercase}
+.gnav-card b{font-weight:700;font-size:14px;overflow-wrap:anywhere}
+.gnav-next{text-align:right}
+.gnav-botall{display:flex;justify-content:center;padding-top:6px}
+.pgnav{justify-content:flex-end}
+@media(max-width:420px){.gnav-card b{font-size:13px}}</style><nav class="gnav gnav-top" aria-label="Gallery navigation"><div class="gnav-row"><a class="gnav-all" href="../">&larr;&nbsp;<span data-gl="all">All elections</span></a><a class="gnav-step" data-gn="bulgaria" href="../bulgaria/" aria-label="Bulgaria" title="Bulgaria">&lsaquo;</a><a class="gnav-step" data-gn="spain" href="../spain/" aria-label="Spain" title="Spain">&rsaquo;</a></div><div class="gnav-pg" role="group" aria-label="Pages for this country"><a href="./" aria-current="page"><span data-gl="p:trinidad-tobago/index.html">By electors</span></a><a href="ballots.html"><span data-gl="p:trinidad-tobago/ballots.html">By ballots cast</span></a></div></nav><!--/gnav-top--><div class="wrap">
   <header>
-    <nav class="pgnav"><a class="back" href="../">&larr; All elections</a></nav>
+    <nav class="pgnav"></nav>
         <div id="intro-host" hidden></div>
     <p class="kicker" id="mapstart">Trinidad and Tobago · general election · April 28, 2025</p>
     <h1>Trinidad and Tobago, by land and by electors</h1>
@@ -990,4 +1011,8 @@ td.m { font-family: var(--f-mono); }
   window.__ga = { META: META, tot: tot, totPop: totPop, lensKick: lensKick, setView: setView, lens: lens, setAll: setAll, toggle: toggleCounty, T: T, WW: WW, C: C, instant: function (v) { setAll(v, true); } };
 })();
 </script>
-</html>
+<!--gnav-bot--><nav class="gnav gnav-bot" aria-label="Gallery navigation"><div class="gnav-cards"><a class="gnav-card gnav-prev" href="../bulgaria/"><small>&lsaquo;&nbsp;<span data-gl="prev">Previous</span></small><b data-gl="n:bulgaria">Bulgaria</b></a><a class="gnav-card gnav-next" href="../spain/"><small><span data-gl="next">Next</span>&nbsp;&rsaquo;</small><b data-gl="n:spain">Spain</b></a></div><div class="gnav-botall"><a class="gnav-all" style="margin:0" href="../">&larr;&nbsp;<span data-gl="all">All elections</span></a></div></nav><script>(function(){var D={"l": {"en": 1, "bg": 1, "es": 1}, "p": {"bulgaria/index.html": {"en": "Parliamentary, April 2026", "bg": "Parliamentary, April 2026", "es": "Parliamentary, April 2026"}, "bulgaria/runoff.html": {"en": "Presidential runoff", "bg": "Presidential runoff", "es": "Presidential runoff"}, "bulgaria/bg.html": {"en": "", "bg": "Парламентарни, април 2026", "es": ""}, "bulgaria/runoff-bg.html": {"en": "", "bg": "Президентски балотаж", "es": ""}, "trinidad-tobago/index.html": {"en": "By electors", "bg": "By electors", "es": "By electors"}, "trinidad-tobago/ballots.html": {"en": "By ballots cast", "bg": "By ballots cast", "es": "By ballots cast"}, "spain/index.html": {"en": "Seat by seat", "bg": "Seat by seat", "es": "Escaño a escaño"}, "spain/towns/index.html": {"en": "Town by town", "bg": "Town by town", "es": "Municipio a municipio"}, "new-zealand/index.html": {"en": "General electorates", "bg": "General electorates", "es": "General electorates"}, "new-zealand/maori/index.html": {"en": "Māori electorates", "bg": "Māori electorates", "es": "Māori electorates"}}},U={"en": {"all": "All elections", "prev": "Previous", "next": "Next", "aria": "Gallery navigation", "own": "Pages for this country"}, "bg": {"all": "Всички избори", "prev": "Предишна", "next": "Следваща", "aria": "Навигация в галерията", "own": "Страници за тази държава"}, "es": {"all": "Todas las elecciones", "prev": "Anterior", "next": "Siguiente", "aria": "Navegación de la galería", "own": "Páginas de este país"}},N={"usa": {"en": "United States", "bg": "САЩ", "es": "Estados Unidos"}, "brazil": {"en": "Brazil", "bg": "Бразилия", "es": "Brasil"}, "bulgaria": {"en": "Bulgaria", "bg": "България", "es": "Bulgaria"}, "tt": {"en": "Trinidad & Tobago", "bg": "Тринидад и Тобаго", "es": "Trinidad y Tobago"}, "spain": {"en": "Spain", "bg": "Испания", "es": "España"}, "whatif": {"en": "Spain: what if only … had voted?", "bg": "Испания: ако гласуваха само …", "es": "España: ¿y si solo hubieran votado …?"}, "nz": {"en": "New Zealand", "bg": "Нова Зеландия", "es": "Nueva Zelanda"}, "israel": {"en": "Israel", "bg": "Израел", "es": "Israel"}};function L(){var l=(document.documentElement.lang||'en').slice(0,2);return D.l[l]?l:'en'}
+function set(){var l=L(),u=U[l];document.querySelectorAll('[data-gl]').forEach(function(e){var k=e.getAttribute('data-gl');e.textContent=k.indexOf('n:')===0?N[k.slice(2)][l]:k.indexOf('p:')===0?D.p[k.slice(2)][l]:u[k]});
+document.querySelectorAll('.gnav-top,.gnav-bot').forEach(function(n){n.setAttribute('aria-label',u.aria)});
+document.querySelectorAll('.gnav-step').forEach(function(a){var n=N[a.dataset.gn][l];a.title=n;a.setAttribute('aria-label',n)})}
+set();new MutationObserver(set).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})();</script><!--/gnav-bot--></html>
